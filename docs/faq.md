@@ -51,10 +51,20 @@ possibility. See [`research/multimodal-unification/README.md`](../research/multi
 
 ### Do you need a large language model to read it?
 
-That would violate the founding principles. A representation whose meaning depends on a particular model
-cannot be archived, cannot be independent, and cannot be a lingua franca. The programme is investigating
-whether learned components can be *optional enhancements* with a documented non-learned decode path
-(P-06, P-10). Whether that is achievable is an open question, not a settled one.
+Not necessarily, and not a private one. The programme is explicitly open to neural components — including
+a neural decoder — provided they are openly specified, openly licensed, versioned, and reproducible by an
+independent party (P-06, RQ-604). What would violate the principles is a representation whose meaning
+depends on a checkpoint that only one organisation holds, or on a hosted service that can disappear.
+
+Whether a neural component can be made reproducible enough to be *normative* is one of the project's
+central open questions (H-09). The answer may be no. It is not excluded in advance.
+
+### Is RVR a compression format?
+
+Partly, and only partly. Compression is one of twelve objectives. A representation can be larger and
+still be better if it reduces the work needed to understand, edit, transmit, or reconstruct the content.
+See [`RESEARCH.md`](../RESEARCH.md#4-the-objective-vector). No compression results are claimed here,
+because no experiments have been run.
 
 ### Is this AGI-adjacent, or a claim about machine consciousness?
 
@@ -77,9 +87,13 @@ is not achievable, and would publish that result. Some gates may take years; som
 
 ### Can I use the material in this repository?
 
-Not yet. There is no license, which means no rights are granted. This is an unresolved founder
-decision, documented in [`LICENSE-STATUS.md`](../LICENSE-STATUS.md). Do not build on the material until
-the licensing position is settled.
+Yes, with attribution, under the license that governs each kind of material: CC BY 4.0 for documents and
+research, Apache 2.0 for software, CC0 1.0 for test vectors explicitly designated as such, and no license
+for the branding. The scope and the exact texts are in [`LICENSING.md`](../LICENSING.md).
+
+One caveat: the licensing structure is prepared but **not yet approved by the founder**, and publication
+will not proceed until it is. If you are planning to build on the material at scale, check the status
+there first.
 
 ### How can I contribute if there is nothing to build?
 

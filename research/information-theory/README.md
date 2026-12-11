@@ -28,6 +28,8 @@ made "nearly free" is therefore an information-theoretic question with a design 
 - [RQ-102](../QUESTIONS.md#rq-102) — can one formalism cover discrete, continuous, and symbolic sources?
 - [RQ-103](../QUESTIONS.md#rq-103) — marginal cost of explicit structure in bits and tokens.
 - [RQ-104](../QUESTIONS.md#rq-104) — is legibility opposed to machine optimality, or Pareto-related?
+- [RQ-105](../QUESTIONS.md#rq-105) — the frontier when twelve objectives are optimised together.
+- [RQ-106](../QUESTIONS.md#rq-106) — can "total work" be a single quantity, or only a vector?
 
 ## What is established
 
@@ -57,6 +59,25 @@ pretend to have escaped them.
   a tokenizer that is itself a model artefact.
 - Whether "human-inspectable" can be expressed as a constraint on the achievable region rather than as a
   post-hoc filter.
+- Whether the twelve-objective vector in [`../../RESEARCH.md`](../../RESEARCH.md#4-the-objective-vector)
+  has a non-degenerate Pareto frontier, or whether every objective trades monotonically against every
+  other (RQ-105). A degenerate frontier would still be a result: it would mean that "work compression"
+  (H-10) is not possible in general, only locally.
+- Whether work — joules, FLOPs, tokens, human minutes — can be aggregated at all without smuggling in
+  exchange rates that vary by context (RQ-106).
+
+## An accounting note on energy and compute
+
+Two objectives are usually omitted from format discussions and should not be:
+
+- **Decode energy.** A format that is materially smaller and substantially more expensive to decode may
+  be a net loss on battery-powered devices, and a net loss for the grid at scale. No claim of efficiency
+  is complete without it.
+- **Amortised encode cost.** Generative and learned encoders can be expensive at write time. A format
+  used by millions of consumers must account for the cost of *creation*, not only of consumption.
+
+Neither quantity is easy to measure honestly — device class, utilisation, and measurement boundaries all
+matter — and the programme treats both as open measurement problems rather than as settled metrics.
 
 ## Tensions with other areas
 
@@ -78,8 +99,13 @@ Each is deliberately small, and each can be run without committing to an archite
    tokenizers. Report the correlation. If token cost is largely independent of bit cost, that is a
    finding with immediate design consequences.
 3. **Side-information accounting.** Measure how much of a learned codec's advantage disappears when the
-   decoder is denied access to a model trained on the same distribution. This is a direct probe of the
-   model-independence tax (see also [RQ-301](../QUESTIONS.md#rq-301)).
+   decoder is denied access to a model trained on the same distribution, and how much returns when the
+   model is replaced by a second, independently trained model. The first number is the dependence tax;
+   the second is what standardisation can recover (RQ-301, H-09).
+4. **Objective-vector sweep.** For one corpus and one task, measure four objectives simultaneously — size,
+   decode time, decode energy, and a legibility score — across three or four encodings. Plot the resulting
+   points. The experiment's value is not the numbers but whether a non-degenerate frontier appears at all
+   (RQ-105).
 
 ## What a negative result would mean
 
@@ -90,6 +116,10 @@ than that it is costless. That is a weaker and more honest position, and it must
 
 If RQ-102 shows no unified formalism is possible, unification remains an engineering ambition rather
 than a theoretical one — which raises, not lowers, the burden of proof.
+
+If the objective frontier is degenerate — every objective trading monotonically against every other with
+no region of mutual improvement — then work compression (H-10) is not achievable in general, and the
+programme must restrict its efficiency claims to specific, measured contexts.
 
 ## Reading
 

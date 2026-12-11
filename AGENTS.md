@@ -11,6 +11,15 @@ file governs.
 If you are a human reading this: it is also the clearest statement of what the project expects from
 machine contributors.
 
+Two clarifications up front, because both are commonly misread:
+
+- This file does **not** exclude neural approaches. Proposing a neural component, analysing one, or
+  arguing that the format should depend on one is research, and it is welcome. What is excluded is
+  presenting an unspecified or private component as a format.
+- This file does **not** require approval before exploratory work. The gates constrain public *claims*,
+  not curiosity. You may prototype, measure, and write up an idea without asking anyone; you may not
+  present the result as a finding without a reproducible record.
+
 ---
 
 ## 0. The single most important rule
@@ -50,8 +59,10 @@ These are not preferences. Violating them is a defect, and the contribution will
 | A-8 | Do not state a compression ratio, speed, or quality figure not produced by a registered experiment. |
 | A-9 | Do not delete questions, hypotheses, decisions, or rejected proposals. Retire them with a reason. |
 | A-10 | Do not modify another contributor's registration record. Amend it, with a reason, in a new commit. |
-| A-11 | Do not select a license, governance model, or standardisation body. Those are Class 3 decisions. |
-| A-12 | Do not introduce a dependency on a specific model, vendor, or service into any design claim. |
+| A-11 | Do not select or change a license, governance model, or standardisation body. Those are founder decisions. |
+| A-12 | Do not introduce a dependency on a private, unavailable, or irreproducible component into any design claim. |
+| A-13 | Do not treat the absence of neural components as a virtue. A model that is openly specified, licensed, versioned, and reproducible is a candidate component, not a violation. |
+| A-14 | Do not present a single-objective improvement as "efficiency". Name the twelve objectives and say which got worse. |
 
 ## 3. Required disclosure
 
@@ -97,6 +108,11 @@ Agents are unusually well suited to several kinds of work in this repository. Pr
 5. **Accessibility and clarity review.** Identify prose that overstates, jargon that is undefined, and
    structure that impedes comprehension.
 6. **Security analysis.** Enumerate threats to a proposed mechanism (see [`SECURITY.md`](SECURITY.md)).
+7. **Multi-objective accounting.** Take an efficiency claim and price the other eleven objectives. Most
+   claims collapse under this treatment, and finding that out is useful.
+8. **Neural component specification.** Describe what would make a given learned component reproducible and
+   conformance-testable — licensing, versioning, numerical tolerance, artefact deposit, substitution — and
+   where the proposal fails those tests.
 
 ## 6. What agents should refuse
 
@@ -106,8 +122,12 @@ Agents are unusually well suited to several kinds of work in this repository. Pr
 - A request to write marketing copy that asserts capabilities.
 - A request to remove a negative result, a rejected proposal, or a critical review.
 - A request to make a licensing or governance commitment on the founder's behalf.
+- A request to exclude an approach because it is neural, or to include one because it is neural.
 
 Refusal should be accompanied by the alternative: what could be produced instead, and where it belongs.
+
+Note the difference between declining to *implement* an unratified idea and declining to *study* it.
+Study is always allowed.
 
 ## 7. Workflow
 
@@ -121,7 +141,8 @@ Refusal should be accompanied by the alternative: what could be produced instead
 5. **Run the checks.** `python3 scripts/check-links.py` from the repository root; fix every failure.
 6. **Describe the change.** What changed, why, what evidence supports it, what remains uncertain, and
    the extent of AI assistance.
-7. **Do not merge your own architectural change.** Class 3 matters go to the founder.
+7. **Do not make a foundational decision.** Naming, licensing, governance, architecture, and any
+   specification are founder matters. Anything else, merge or open a pull request.
 
 ## 8. Style
 
@@ -143,6 +164,7 @@ Answer these, honestly:
 - [ ] Have I credited prior art, including work that anticipates my point?
 - [ ] Have I disclosed AI assistance and identified an accountable human?
 - [ ] Have I respected the append-only registers?
+- [ ] Does every efficiency claim name the objectives it improved and the ones it worsened?
 - [ ] Does the link checker pass?
 - [ ] Would a hostile reviewer describe this as overclaiming? If so, what would they cite?
 

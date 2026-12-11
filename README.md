@@ -6,203 +6,184 @@
 
 <br>
 
-> **Status — founding research phase.** This repository contains a research programme, not a product.
-> There is **no RVR format, no `.rvr` syntax, no codec, no parser, no runtime, and no formal specification**.
-> Nothing here has been benchmarked, implemented, or validated. Every technical statement marked as a
-> hypothesis is untested. See [`specification/`](specification/README.md) for the explicit non-existence statement.
+> **Status — founding research phase.** RVR is a research initiative, not a product. There is **no RVR
+> format, no `.rvr` syntax, no codec, no parser, no runtime, and no specification**. Nothing here has
+> been implemented or benchmarked. Every technical claim is labelled as a hypothesis, an assumption, or
+> an open question.
 
----
+RVR is an open research initiative asking one question: **can a single representation of digital
+information serve people and machines at the same time?**
 
-## What would digital information look like if humans and artificial intelligence had designed computing together from the beginning?
-
-That is the question this repository exists to investigate.
-
-RVR is an open research initiative to determine whether a single, AI-native representation of digital
-information is possible — one representation for text, images, audio, video, animation, structured data,
-and the semantic relations between them. Not a document format. Not a markup language. Not a container
-of familiar files under a new extension.
-
-A common language through which humans and artificial intelligence can understand, create, exchange,
-edit, and experience information together.
+Not a document format. Not a markup language. Not a container of familiar files under a new extension.
+A shared language for text, images, sound, film, diagrams, data, and the relations between them — built
+on the assumption that artificial intelligence is part of computing, not an accessory to it.
 
 <p align="center"><strong>One format. Every modality. Any intelligence.</strong></p>
 
----
+## For everyone
 
-## Why this question, and why now
+RVR is not only for programmers, AI researchers, or specialists. If it works, it should be usable by an
+ordinary person, on an ordinary device, offline, without an account — and it should be legible enough to
+inspect, correct, and trust.
 
-The representations that carry most digital information today were designed for a world in which
-artificial intelligence was not infrastructure. They are not defective — they are extraordinarily
-successful artefacts of their time, and much of modern computing depends on them.
+That ambition is a constraint on the research, not a promise about the outcome.
 
-But they encode a division of labour that is no longer the only one available:
+## The founding question
 
-| Assumption of the legacy landscape | What becomes possible when intelligence is a participant |
+> **What would digital information look like if humans and artificial intelligence had designed
+> computing together from the beginning?**
+
+The formats that carry most of the world's information were designed before intelligence was part of the
+pipeline. They are remarkable achievements, and nothing here claims they have failed. But they encode a
+division of labour — humans make meaning, machines store and move bytes, a human interprets again at the
+other end — that is no longer the only one available.
+
+When a machine meets that landscape, it spends enormous effort reconstructing context the file never
+recorded: what a document means, which parts of an image matter, how a soundtrack relates to a scene.
+That effort is not inevitable. It is the residue of a design decision made in another century.
+
+## What we are investigating
+
+Traditional formats optimise one thing: how few bytes carry a given signal at a given fidelity. RVR asks
+whether a representation can improve on **twelve objectives at once**:
+
+<p align="center">
+<sub>
+<strong>storage size</strong> · semantic preservation · AI comprehension cost · AI generation cost<br>
+token efficiency · computational requirements · energy consumption · human readability<br>
+editing and transformation cost · reconstruction fidelity · cross-modal interoperability<br>
+consumer accessibility
+</sub>
+</p>
+
+The ambition is not only to compress information, but to investigate whether the **amount of work
+required to understand, manipulate, transmit, and reconstruct it** can be compressed too.
+
+We call this *work compression*. It is a hypothesis, not a result. The objectives genuinely conflict, and
+the programme exists to find out which conflicts are structural and which are artefacts of the formats we
+inherited.
+
+## What RVR is not
+
+- **Not a specification.** None exists, and none will be written before the evidence justifies it.
+  See [`specification/`](specification/README.md).
+- **Not a codec or an implementation.** No parser, no runtime, no `.rvr` file with a defined meaning.
+- **Not a wrapper.** An archive of JPEGs and PDFs is not a universal representation; it is the same
+  fragmentation one level deeper.
+- **Not a claim that existing formats are obsolete.** They are studied, compared, and used as evidence.
+- **Not a vehicle for one company's model.** A representation defined by a private checkpoint is a
+  service, not a language.
+
+## Start here
+
+| If you are… | Read |
 |---|---|
-| Content is authored once and consumed by a human or rendered by a fixed pipeline. | Content can be interpreted, re-expressed, and reconstructed by systems that understand it. |
-| Structure is either machine-optimized or human-readable, rarely both. | A shared structure can carry both, if the representation is designed for translation rather than for a single reader. |
-| Every modality is a separate specification, toolchain, and failure mode. | Modalities could share a substrate for structure, provenance, relations, and fidelity — while keeping specialized coding where physics demands it. |
-| Fidelity is an implementation detail or a fixed number. | Fidelity could be declared, negotiated, and verified inside the representation itself. |
-| Formats are passive containers. | A representation could describe what it means, what it permits, and what it cannot promise. |
-
-None of this is established. Each row is a design space to be explored, not a claim about what RVR
-already does. The honest starting point is a set of hard, possibly insurmountable problems — and a
-commitment to find out.
-
-## What this repository is, and is not
-
-| This repository **is** | This repository **is not** |
-|---|---|
-| A research programme with explicit questions, hypotheses, and falsification criteria | A standard, a draft specification, or an implementation |
-| A record of design tensions, prior art, and open problems | A claim that existing formats are obsolete or have failed |
-| A proposal process for competing, testable ideas | A place to promote one architecture before the evidence exists |
-| An invitation to researchers, engineers, and AI agents | A vendor product announcement |
-
-RVR is at the very beginning. The most valuable contribution right now is not code — it is a sharper
-question, a counterexample, or a negative result.
-
-## The founding bet, stated honestly
-
-We are investigating a hypothesis, not announcing a conclusion:
-
-> That a representation designed from the outset for both human and machine comprehension may achieve
-> something neither the legacy format landscape nor model-specific interfaces can: a stable,
-> inspectable, model-independent substrate for information, whose fidelity and semantics are declared
-> rather than assumed.
-
-The hypothesis may be false. If it is, we intend to demonstrate that clearly and publish the result.
-See [`ROADMAP.md`](ROADMAP.md) for the stop conditions under which the programme would conclude
-that universal representation is not achievable in its current formulation.
+| New to the project | [`docs/welcome.md`](docs/welcome.md) — two minutes on what this is and how to join |
+| Curious about the idea | [`MANIFESTO.md`](MANIFESTO.md) — why the initiative exists, and what it refuses |
+| A researcher | [`RESEARCH.md`](RESEARCH.md) and the [question register](research/QUESTIONS.md) |
+| Looking for something to test | [`research/HYPOTHESES.md`](research/HYPOTHESES.md) — eleven untested claims |
+| A contributor | [`CONTRIBUTING.md`](CONTRIBUTING.md) and the [proposal process](proposals/README.md) |
+| An AI agent | [`AGENTS.md`](AGENTS.md) — the same rules, in operational form |
+| Skeptical | [`docs/faq.md`](docs/faq.md) — including the objections we cannot answer yet |
 
 ## The research programme
 
-Eight intersecting areas, each with its own question register, prior art, and minimal experiments.
-None of them has been resolved; all of them may reshape the others.
+Eight intersecting areas. None is resolved; each may reshape the others.
 
-| Area | Core tension it holds |
+| Area | Question it holds |
 |---|---|
-| [Information theory](research/information-theory/README.md) | What are the limits of representing many modalities under one rate–distortion framework? |
+| [Information theory](research/information-theory/README.md) | What are the limits of representing many modalities against twelve objectives at once? |
 | [Semantic representation](research/semantic-representation/README.md) | Can meaning be represented without borrowing a contested ontology or a particular model? |
-| [Neural compression](research/neural-compression/README.md) | How much may a format depend on learned models before it stops being a format? |
-| [Multimodal unification](research/multimodal-unification/README.md) | Is there a shared substrate, or only a shared container? |
+| [Neural compression](research/neural-compression/README.md) | How may learned components be used without becoming private dependencies? |
+| [Multimodal unification](research/multimodal-unification/README.md) | Is there a shared substrate, or only a shared container — and at what depth? |
 | [Human readability](research/human-readability/README.md) | Can inspection and editability survive contact with machine efficiency? |
-| [Model independence](research/model-independence/README.md) | What does independence mean when decoding uses learned components? |
+| [Model independence](research/model-independence/README.md) | What does independence mean when decoding uses neural components? |
 | [Fidelity and reconstruction](research/fidelity-and-reconstruction/README.md) | How should exactness, approximation, and generation be declared and verified? |
 | [Interoperability](research/interoperability/README.md) | How can a new substrate avoid reproducing the fragmentation it opposes? |
 
-Cross-cutting questions, all open: token efficiency for language models, semantic compression,
-incremental editing and reconstruction, deterministic reproduction, hardware independence, long-term
-archival integrity, efficient decoding on consumer devices, accessibility, privacy and offline
-operation, and extensibility without fragmentation.
+## How we work
 
-Full register: [`research/QUESTIONS.md`](research/QUESTIONS.md).
+1. **Claims are labelled.** Principles, questions, hypotheses, experiments, findings, proposals,
+   decisions, and specifications each have a home and a standard — see
+   [`docs/epistemic-model.md`](docs/epistemic-model.md). Nothing moves up that ladder on rhetoric.
+2. **Experiments are registered, not approved.** Anyone may run exploratory research without asking
+   permission; publishing a finding requires a public record so that others can reproduce it.
+3. **Negative results are kept.** A hypothesis that fails is recorded with the evidence that refuted it.
+4. **Competing approaches are welcome.** No architecture has been chosen. Proposals that disagree with
+   ours are the point, not a problem.
 
-## How ideas become evidence
+## Join
 
-A research initiative is only as credible as its ability to distinguish what it believes from what it
-knows. This repository enforces a strict ladder, described in
-[`docs/epistemic-model.md`](docs/epistemic-model.md):
+RVR is designed for **human–AI collaboration**. We invite:
 
-```
-Founding principles  →  Research questions  →  Hypotheses  →  Experiments  →  Findings
-                                                                     ↓
-                                              Proposals  →  Accepted decisions  →  Formal specification
-```
+- **developers**, to test the questions with code when the time comes;
+- **independent researchers and universities**, to attack the hypotheses and bring the prior art we
+  have missed;
+- **AI laboratories**, to help define what a reproducible, openly specified neural component would
+  require;
+- **AI agents**, to contribute analysis, adversarial review, and literature work under
+  [`AGENTS.md`](AGENTS.md);
+- **anyone** who thinks the idea is wrong, to say where.
 
-Each level has a fixed home in this repository and a required form. A proposal cannot cite a finding
-that has no experiment record. A specification cannot be written from a proposal that has no accepted
-decision. Nothing moves up the ladder on rhetoric alone.
+Contributions are judged on technical merit, reproducibility, and evidence — not on who or what produced
+them. Human and AI contributions are held to the same standard, and AI assistance is disclosed.
 
-## Participate
+Start with a [discussion](https://github.com/BlackRiverAI/RVR/discussions), an
+[issue](https://github.com/BlackRiverAI/RVR/issues), or a pull request. You do not need approval to think
+out loud.
 
-RVR is intended to be a collaborative effort between human researchers and artificial intelligence
-agents, across disciplines: artificial intelligence, information theory, mathematics, neural
-compression, computer science, linguistics, multimedia, computer graphics, human–computer
-interaction, cognitive science, distributed systems, accessibility, and digital preservation.
+## Where this is going
 
-Contributions are evaluated on **technical merit, reproducibility, and supporting evidence** — not on
-the identity or nature of the contributor. Human and AI contributions are held to the same standard,
-and AI-assisted work must disclose the extent of that assistance.
+The roadmap is organised by **evidence gates**, not by dates: map the design space, then run experiments
+that could fail, then — only if the evidence holds — consider a specification. There are explicit stop
+conditions, including the possibility that the programme concludes universal representation is not
+achievable, and publishes that. See [`ROADMAP.md`](ROADMAP.md).
 
-Start with:
+| Now | Next | Later |
+|---|---|---|
+| Question, method, and registers | Comparative studies and first experiments | A candidate family, and only then a specification |
 
-- [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to contribute, and what will not be merged
-- [`AGENTS.md`](AGENTS.md) — the same rules, written for AI agents
-- [`proposals/`](proposals/README.md) — how to introduce, challenge, or compare an idea
-- [`experiments/`](experiments/README.md) — how to design and register an experiment
-- [`docs/faq.md`](docs/faq.md) — candid answers to the obvious objections
+## Licensing and governance
+
+- **Documents and research:** CC BY 4.0.
+- **Software and reference implementations:** Apache License 2.0.
+- **Original test vectors:** CC0 1.0, where explicitly designated.
+- **Branding:** not licensed; see [`LICENSING.md`](LICENSING.md).
+
+The repository is under founder stewardship while the research is being framed. Decisions about naming,
+licensing, and any future architecture remain with the founder; see [`GOVERNANCE.md`](GOVERNANCE.md).
 
 ## Repository map
 
 ```
 RVR/
-├── README.md                  This document
-├── MANIFESTO.md               Why the initiative exists, and what it refuses
-├── PRINCIPLES.md              The fourteen founding principles and their conflicts
-├── RESEARCH.md                The research programme, method, and limits
-├── ROADMAP.md                 Gate-based phases, with stop conditions
-├── GOVERNANCE.md              Interim stewardship, decision classes, unresolved questions
-├── CONTRIBUTING.md            Contribution process and review criteria
-├── AGENTS.md                  Rules for AI agents contributing to RVR
-├── SECURITY.md                Threat model and vulnerability reporting
-├── CODE_OF_CONDUCT.md         Standards of conduct for a research community
-├── GLOSSARY.md                Controlled vocabulary (and terms deliberately left undefined)
-├── LICENSE-STATUS.md          Legal status — no license selected
-├── CITATION.cff               Citation metadata
-├── docs/                      Epistemic model, FAQ
-├── research/                  Eight research areas, question and hypothesis registers
-├── proposals/                 Proposal process and template
-├── experiments/               Pre-registered experiment records
-├── decisions/                 Accepted architectural and process decisions (ADRs)
-├── specification/             Empty by design — no specification exists
-├── assets/branding/           Monochrome identity system
-├── scripts/                   Repository maintenance (link and consistency checks)
-└── .github/                   Issue forms, pull request template, automation
+├── README.md              This page
+├── MANIFESTO.md           Why the initiative exists
+├── PRINCIPLES.md          Fourteen founding principles, and where they collide
+├── RESEARCH.md            The programme, the twelve objectives, known limits
+├── ROADMAP.md             Evidence gates and stop conditions
+├── GOVERNANCE.md          Stewardship and decision-making
+├── CONTRIBUTING.md        How to contribute
+├── AGENTS.md              Rules for AI agents
+├── SECURITY.md            Threat model and vulnerability reporting
+├── CODE_OF_CONDUCT.md     Conduct in a research community
+├── GLOSSARY.md            Controlled vocabulary
+├── LICENSING.md           License scope and status
+├── CITATION.cff           Citation metadata
+├── docs/                  Welcome, epistemic model, FAQ
+├── research/              32 questions, 11 hypotheses, eight areas
+├── proposals/             Proposal process and template
+├── experiments/           Pre-registered experiment records
+├── decisions/             Recorded decisions (ADRs)
+├── specification/         Empty by design — no specification exists
+├── assets/branding/       Monochrome identity system
+├── scripts/               Repository checks and asset tooling
+└── .github/               Issue forms, pull request template, automation
 ```
-
-## Founding principles, in brief
-
-Fourteen principles are stated in full, with their tensions, in [`PRINCIPLES.md`](PRINCIPLES.md).
-The abbreviated form:
-
-1. Neither humanity nor AI should own the future.
-2. Representation must serve comprehension, not only storage.
-3. Every modality is a first-class citizen.
-4. Fidelity is declared, not assumed.
-5. Determinism is a mode, not a default.
-6. No representation may require a specific model.
-7. No representation may require specific hardware.
-8. Structure must survive editing.
-9. Efficiency is measured, never asserted.
-10. Archival integrity outlives its authors.
-11. Accessibility is a design constraint, not a feature.
-12. Extension must not fragment.
-13. Privacy and offline operation are structural properties.
-14. Claims are provisional; evidence is cumulative.
-
-These principles are **not** a specification, and they conflict with one another in ways the research
-programme exists to study.
-
-## Governance and legal status
-
-**Unresolved, by design.**
-
-- No software license has been selected. Until one is, no rights are granted — see
-  [`LICENSE-STATUS.md`](LICENSE-STATUS.md).
-- No governance model has been adopted. The repository is currently under founder stewardship, with
-  an explicit intent to move toward neutral, multi-stakeholder stewardship if the programme matures.
-  See [`GOVERNANCE.md`](GOVERNANCE.md).
-- The acronym RVR is deliberately undefined. Naming is an architectural act, and it is reserved for
-  the founder once the design space is better understood.
-
-Founder approval is required for any decision affecting licensing, governance, naming, or the
-fundamental architecture of the representation.
-
-## Cite and contact
-
-Citation metadata is provided in [`CITATION.cff`](CITATION.cff). Because RVR is a research
-programme rather than a published result, citation should describe it as such.
 
 ---
 
-<p align="center"><sub><strong>BLACKRIVER RVR</strong> — an initiative of BlackRiver AI Ltd · Founding research phase · MMXXVI</sub></p>
+<p align="center">
+<sub><strong>BLACKRIVER RVR</strong> · The lingua franca of the AI era · One format. Every modality. Any intelligence.</sub><br>
+<sub><em>Neither humanity nor AI should own the future.</em></sub>
+</p>

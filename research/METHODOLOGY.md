@@ -44,6 +44,28 @@ edited into the original.
 **Why this matters here.** This field is full of results that were produced after the metric was chosen
 to make them look good. Pre-registration is the cheapest available defence.
 
+Registration is a **record, not a permission**. You are not asking anyone to approve your work; you are
+making it reproducible and preventing yourself — with the best intentions — from choosing the metric after
+seeing the result. No external approval is required to run exploratory work, and nothing here should be
+read as one.
+
+## 2a. Reporting the objective vector
+
+An experiment that reports only size has measured one twelfth of the question. Every empirical report must
+state, for the objectives it measured:
+
+| Requirement | Why |
+|---|---|
+| Which of the twelve objectives were measured ([`../RESEARCH.md`](../RESEARCH.md#4-the-objective-vector)) | Prevents a single-number claim from masquerading as efficiency |
+| Which objectives were **not** measured, and why | Absence is a result about the scope |
+| Encode cost as well as decode cost | A format that is cheap to read and expensive to write has moved the cost |
+| Energy, where measurable, with the method stated | Battery and grid cost are real, and invisible otherwise |
+| Device class and versions | A decode budget without a device is not a measurement |
+| The weighting, if any objective was aggregated | Aggregation is a value judgement and must be visible |
+
+Where a quantity cannot be measured honestly, say so. "We did not measure energy because the measurement
+environment was not controlled" is a legitimate entry; silence is not.
+
 ## 3. Baselines
 
 Every comparative claim must name a baseline that a sceptical reader would accept as strong. For this
@@ -56,7 +78,8 @@ programme, at minimum:
 | Editing locality | Byte- or block-level editing in a comparable format |
 | Cross-modal capability | Sidecar metadata / a document with attachments |
 | Decode cost | A measured decode budget on a stated device class |
-| Archival integrity | Decoding from the specification alone, with all original tooling removed |
+| Archival integrity | Decoding from the specification and deposited artefacts alone, with all original tooling removed |
+| Reproducibility of a neural component | An independent reimplementation built from the specification only, with no shared code or weights |
 
 "Compared to nothing" is not a baseline. "Compared to a deliberately weak encoding of our own design"
 is not a baseline either, and will be rejected at review.

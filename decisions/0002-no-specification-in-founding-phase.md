@@ -30,7 +30,7 @@ During the founding research phase:
 7. No benchmarks, compression ratios, or performance figures are stated except as measured in
    registered experiments.
 
-This constraint is lifted only by an explicit founder decision, expected no earlier than Gate D in
+This constraint is lifted only by an explicit founder decision, expected no earlier than review point D in
 [`../ROADMAP.md`](../ROADMAP.md).
 
 ## Consequences
@@ -54,3 +54,10 @@ The constraint originates in the founder's founding brief. Its consequences are 
 
 Deliberately low, and that is the point: reversing it requires a founder decision and a documented
 evidentiary basis. The decision is recorded so that any future reversal is visible rather than gradual.
+
+## Addendum — 2026-12-11
+
+This decision constrains *syntax*, not *substance*. It does not exclude neural components from RVR, and it
+must not be read as a prohibition on proposing, specifying, or analysing them. A standardised, openly
+licensed, reproducible neural component is part of the design space this decision preserves. See
+[ADR-0004](0004-post-ai-research-stance.md).

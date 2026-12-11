@@ -56,12 +56,12 @@ increase, across all tested projection schemes.
 
 ## H-03 · Model dependence can be localised to declared, replaceable components
 
-**Claim.** A representation can be model-independent in its definition while using learned components
-for reconstruction, if every learned component is specified by *role* and *interface* rather than by
-identity, and if a documented non-learned decode path exists.
+**Claim.** A representation can be independent of any *particular* model while using learned components
+for reconstruction, if every learned component is specified by role, interface, and reproducible
+artefacts rather than by identity, and if the degradation path when a component is absent is declared.
 
-**Rationale.** The failure mode is not "uses a model" but "is defined by a model". Localisation is the
-difference.
+**Rationale.** The failure mode is not "uses a model" but "is defined by a model that nobody else can
+obtain or rebuild". Localisation and reproducibility are the difference.
 
 **Prediction.** Substituting every learned component in a candidate design with an alternative
 preserving only the declared interface yields decodable output whose degradation is measurable and
@@ -74,22 +74,32 @@ design whose core representation becomes meaningless without a specific checkpoi
 
 ---
 
-## H-04 · A shared substrate exists at the level of relations, not samples
+## H-04 · Unification is possible at a deeper level than relational structure
 
-**Claim.** Modalities do not share a common sample space, but they may share a common *relational*
-structure: entities, events, constraints, and their compositions. Unification is achievable
-structurally even where coding cannot be unified.
+**Claim.** Modalities do not share a sample space, but they may share a representational substrate whose
+units are neither raw samples nor conventional media objects. Several levels are plausible, and the
+programme treats them as competing candidates rather than as a settled hierarchy:
 
-**Rationale.** Images, audio, and text all support segmentation into parts and relations among parts;
-what differs is the physics of the parts, not necessarily the topology of their organisation.
+1. **Relational** — modality-specific payloads, with first-class structure expressing what relates to what.
+2. **Latent** — a joint representational space, learned or constructed, in which content from different
+   modalities is expressed by comparable structure.
+3. **Hybrid** — a shared substrate for structure and a modality-specific layer for physics, with a defined
+   interface between them.
 
-**Prediction.** A relation-first representation can express edits and queries uniformly across at least
-three modalities, with per-modality payloads carrying the physics.
+**Rationale.** Multimodal models demonstrate that a joint space can be *learned*. What is unknown is
+whether such a space can be *specified, edited, standardised, and decoded reproducibly* — the difference
+between a demonstration and a format. The relational approach is the easiest to specify and may be the
+least powerful; the latent approach is the most powerful and may be the least specifiable.
 
-**Disconfirmed by.** A demonstrated task in which relation-first structure provides no uniform
-capability beyond wrapping native formats.
+**Prediction.** At least one substrate-level representation supports edit, query, relation, and
+reconstruction uniformly across three modalities without wrapping native formats, at a cost competitive
+with a relations-only design.
 
-**Related.** RQ-401, RQ-402, RQ-201, RQ-203 · **Status:** untested
+**Disconfirmed by.** Evidence that every substrate-level design either collapses to an envelope in
+practice, forfeits the per-modality guarantees that make each domain tractable, or cannot be edited
+locally without full re-encoding.
+
+**Related.** RQ-401, RQ-402, RQ-404, RQ-201, RQ-203 · **Status:** untested
 
 ---
 
@@ -112,23 +122,27 @@ the evaluating model changes.
 
 ---
 
-## H-06 · Archival integrity imposes a hard floor on representation design
+## H-06 · Archival integrity requires reproducibility, not the absence of learned components
 
-**Claim.** Any representation intended for multi-decade preservation must admit a minimal, fully
-documented decoder that uses no learned components; therefore learned components can only be
-*enhancements*, never prerequisites.
+**Claim.** A representation can remain archival with neural components, provided every required component
+is fully specified, openly licensed, versioned, and reproducible from deposited artefacts, and provided a
+documented degradation path exists. The binding constraint is **reproducibility**, not the absence of
+models.
 
-**Rationale.** Model checkpoints, frameworks, and hardware are not archival artefacts. A format that
-depends on them inherits their lifespan.
+**Rationale.** Model checkpoints and frameworks are not archival artefacts — but neither is a codec
+binary. What matters is whether a competent independent party, decades later, can reconstruct the required
+behaviour from what was deposited. A fixed, documented, openly licensed component can meet that test; an
+unversioned hosted service cannot.
 
-**Prediction.** Candidates with a documented non-learned decode path can be decoded from the
-specification alone after all original tooling is removed; candidates without one cannot.
+**Prediction.** A minimal interpreter built from the specification plus deposited artefacts — after all
+original tooling and model hosts are removed — reproduces output within the declared bound, while a design
+that depends on an unversioned hosted model does not.
 
-**Disconfirmed by.** A documented, minimal, non-learned procedure that recovers a learned-component
-representation's content without the component — which would be equivalent to saying the component was
-never necessary.
+**Disconfirmed by.** A required component that cannot be reconstructed from its documentation and
+deposited artefacts by an independent party, or whose substitution changes the declared meaning of the
+content without a corresponding fidelity declaration.
 
-**Related.** RQ-602, RQ-702 · **Status:** untested
+**Related.** RQ-602, RQ-604, RQ-702 · **Status:** untested
 
 ---
 
@@ -165,6 +179,72 @@ rate materially above chance, and for which violating the bound is detectable.
 original.
 
 **Related.** RQ-302, RQ-701, RQ-702, RQ-704 · **Status:** untested
+
+---
+
+## H-09 · A standardised open neural component can be normative without reintroducing model dependence
+
+**Claim.** A neural component becomes a legitimate part of a format — rather than a vendor dependency —
+when it is specified (architecture, weights or reproducible training procedure, tokenisation or
+preprocessing, numerical tolerances), openly licensed, versioned immutably, and accompanied by conformance
+tests. Under those conditions, "requires a model" stops meaning "requires a particular company".
+
+**Rationale.** The distinction that matters is not neural versus symbolic; it is *obtainable and
+deterministic* versus *private and drifting*. Symbolic codecs have had reference implementations and
+conformance suites for decades; there is no principled reason a neural component cannot have the same,
+only an engineering cost.
+
+**Prediction.** Two independent implementations of the same component specification, built without
+sharing code, produce outputs that agree within the declared tolerance and pass the same conformance
+tests.
+
+**Disconfirmed by.** Implementations that agree on the specification but diverge on output beyond the
+declared bound, or a component whose behaviour cannot be reproduced from deposited artefacts.
+
+**Related.** RQ-604, RQ-601, RQ-602 · **Status:** untested
+
+---
+
+## H-10 · A representation can reduce total work, not only size
+
+**Claim.** In at least some regimes, a representation can reduce the total work required across a
+lifecycle — encode, transmit, decode, understand, edit, re-encode, reconstruct — even where it does not
+reduce stored size. This is what the programme calls *work compression*, and it is a hypothesis, not a
+result.
+
+**Rationale.** Every legacy format pushes interpretation outward: into each consumer, each application,
+each conversion pipeline, each model that must reconstruct context the file never recorded. Moving some
+of that work inward, once, may be cheaper in aggregate even at a larger file size.
+
+**Prediction.** At least one measured corpus and task set in which a candidate representation reduces
+aggregate work — compute, energy, or human effort — against a strong baseline at matched fidelity, with
+the trade-offs reported per objective.
+
+**Disconfirmed by.** A Pareto frontier in which every objective moves monotonically against every other,
+or an aggregate work increase across all tested conditions.
+
+**Related.** RQ-105, RQ-106, RQ-403, RQ-502 · **Status:** untested
+
+---
+
+## H-11 · Decode cost can be bounded and predicted from the representation before decoding
+
+**Claim.** A representation can expose enough structure that a consumer device can predict, within a
+stated tolerance, the computational and energy cost of reconstructing a given piece of content — before
+committing to the work.
+
+**Rationale.** This is the practical condition for P-07 and P-11: a user on a constrained device must be
+able to choose what to open, and an operating system must be able to refuse content that would exhaust
+the device. Legacy formats make this nearly impossible; a format designed with declared structure could
+make it routine.
+
+**Prediction.** Predicted cost falls within the stated tolerance of measured cost across a defined device
+class, and the prediction can be computed in negligible time relative to decode.
+
+**Disconfirmed by.** Cost predictions that require decoding, or that vary by more than the tolerance
+across conforming decoders.
+
+**Related.** RQ-605, RQ-303, RQ-105 · **Status:** untested
 
 ---
 

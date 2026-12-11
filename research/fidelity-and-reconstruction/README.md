@@ -46,6 +46,9 @@ of the representation, not an assumption inherited from a file extension.
   rich enough declaration system is a specification language, and specification languages are hard.
 - Whether *semantic* fidelity (RQ-703) is measurable at all beyond narrow task classes. Our position is
   that it is currently a research target, not a tool.
+- How fidelity is defined when the decoder is a standardised neural component. Tolerance-based
+  conformance may be the only honest answer, and if so, the fidelity declaration must carry the tolerance
+  rather than promise exactness (RQ-604).
 - What "deterministic" should mean for generative reconstruction (RQ-702). Three candidate notions:
   *reproducible* (same declared constraints satisfied), *deterministic* (same bytes), and *equivalent*
   (same semantics under a stated relation). They have different costs and different uses.

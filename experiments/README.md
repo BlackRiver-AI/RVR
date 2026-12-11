@@ -15,18 +15,22 @@ No experiments have been registered yet.
 
 ## Process
 
-1. **Propose.** Open a discussion or proposal that motivates the experiment. Link the question (RQ) and
-   hypothesis (H) it addresses.
+1. **Propose.** Open a discussion or proposal that motivates the experiment, if you want feedback. This
+   step is optional; it exists for conversation, not for permission.
 2. **Register.** Copy [`TEMPLATE.md`](TEMPLATE.md) to `EXP-NNNN-short-slug.md` and fill in the
    pre-registration sections. Open a pull request. The record is merged **before** results exist.
 3. **Run.** Follow the registered procedure. Any deviation is recorded as an amendment, with a reason,
    in a later commit — never by editing the original registration.
 4. **Report.** Add the results sections. State what was observed, what it means, and what it does not
    mean. Publish artefacts (code, data, outputs) with checksums.
-5. **Review.** A reviewer who did not run the experiment attempts to falsify the interpretation.
+5. **Review.** Where a reviewer is available, they attempt to falsify the interpretation. A finding with
+   only self-review is labelled `preliminary`.
 6. **Record the finding.** If the result bears on a hypothesis, update
    [`../research/HYPOTHESES.md`](../research/HYPOTHESES.md) with the outcome and its scope. Link the
    experiment.
+
+Registration is a **public record, not a permission**. Nobody approves your experiment; you are making it
+reproducible and preventing the metric from being chosen after the fact.
 
 ## Rules
 
@@ -36,6 +40,8 @@ No experiments have been registered yet.
   separately and labelled.
 - **No baseline substitution.** The registered baseline is the baseline. A weaker baseline added later
   does not replace it.
+- **Report every objective measured, including the ones that got worse.** An experiment that measures
+  only size has measured one twelfth of the question.
 - **Negative results are published.** An experiment that fails is complete, not abandoned. `abandoned`
   is reserved for experiments stopped for external reasons.
 - **Artefacts or it did not happen.** Code, data, and outputs must be available to a third party, or the

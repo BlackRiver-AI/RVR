@@ -20,7 +20,7 @@ be inferred from one to another.
 | 8 | **Specification** | [`specification/`](../specification/README.md) | What is normatively required? | — **does not exist** — | — |
 
 The ladder is ordered. A layer may cite layers below it; a layer may not assert conclusions from layers
-above it. The specification layer is empty by design, and remains so until Gate D.
+above it. The specification layer is empty by design, and remains so until review point D.
 
 ## 2. Claim-strength vocabulary
 
@@ -40,22 +40,38 @@ label:
 `measured` and `decided` are the only labels that permit a capability statement. "RVR supports X" is
 valid only with a decision record; "RVR achieves Y" requires a measured result.
 
+### Exploratory work sits outside the ladder
+
+Not everything is a claim. Prototypes, sketches, notebooks, arguments in a discussion, and half-formed
+ideas are **exploratory work**, and they are welcome without registration, review, or approval.
+
+The ladder constrains what the project *publishes as knowledge*, not what anyone is allowed to think. The
+distinction is practical:
+
+- Exploratory work may be wrong, unreplicated, and untidy. It must not be presented as a finding.
+- Anyone may explore without asking. Nobody needs permission to be curious.
+- When exploratory work produces a result you want others to rely on, register it and report it — that is
+  the only step that requires anything of you.
+
 ## 3. Promotion rules
 
 **Question → hypothesis.** A question becomes a hypothesis when a specific, falsifiable claim is
 articulated, together with the observation that would contradict it, and the claim is registered.
 
-**Hypothesis → finding.** Only through a registered experiment with published artefacts, followed by
-adversarial review. The finding carries the hypothesis's ID and states the scope within which it holds.
+**Hypothesis → finding.** Through a registered experiment with published artefacts, and independent
+review where a reviewer is available. The finding carries the hypothesis's ID and states the scope within
+which it holds. A finding reviewed only by its author is labelled `preliminary` and may not be cited as
+more than preliminary.
 
 **Finding → proposal.** A proposal may cite a finding, with its scope intact. Generalising from the
 finding is a new hypothesis, not a proposal.
 
-**Proposal → decision.** Requires founder or delegated approval, plus evidence proportionate to the
-class of decision. A decision that would constrain future architecture may not rest on a single
-unreplicated result.
+**Proposal → decision.** Requires evidence proportionate to the class of decision, and the approval of
+whoever owns that class: maintainers for everyday and institutional matters, the founder for foundational
+ones ([`../GOVERNANCE.md`](../GOVERNANCE.md)). A decision that would constrain future architecture may not
+rest on a single unreplicated result.
 
-**Decision → specification.** Requires Gate D and founder approval. No specification text may be
+**Decision → specification.** Requires review point D and founder approval. No specification text may be
 written on the basis of a proposal alone.
 
 **Anything → deletion.** Not permitted for questions, hypotheses, decisions, experiments, or rejected
@@ -97,7 +113,7 @@ carried forward rather than averaged away.
 | Vision stated as architecture | "RVR will unify all media" in a design document | Layer 2, where the question is still open |
 | Speculation cited as evidence | A proposal that cites a blog post and a model's opinion | Layer 4, which requires a registered experiment |
 | Evidence generalised beyond its scope | "The approach works" after one corpus | Layer 5, which requires stated scope |
-| Premature standardisation | A syntax drafted in week two | Layer 8, which is empty until Gate D |
+| Premature standardisation | A syntax drafted in week two | Layer 8, which is empty until review point D |
 | Silent reversal | A decision quietly changed | Layer 7, which is append-only |
 | Authority over evidence | "The founder said so, therefore it is true" | Layer 1 vs Layer 5 — values do not establish facts |
 | Metric shopping | A result reported on a metric chosen afterwards | Layer 4 pre-registration |

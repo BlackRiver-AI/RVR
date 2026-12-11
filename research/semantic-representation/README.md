@@ -46,6 +46,9 @@ compression.
 - Whether semantic structure can be represented *without* committing to a single interpretation — for
   example by representing a set of constraints rather than a resolved reading. H-05 treats this as
   testable in restricted settings.
+- Whether semantic structure should be symbolic at all. A specified, openly licensed, versioned embedding
+  could carry semantic structure that no ontology can express — at the cost of legibility and of the
+  ability to edit it locally (RQ-404). The programme holds both possibilities open.
 - Whether "meaning" is the right abstraction at all, or whether the useful notion is closer to
   *affordance*: what the information allows a reader to do.
 - How provenance and interpretation interact. A representation that records who asserted what may be
@@ -77,10 +80,11 @@ compression.
 
 ## What a negative result would mean
 
-If semantic structure cannot be separated from a specific model or ontology, then P-06 fails for the
-semantic layer specifically: RVR could still represent *content*, but its claim to represent *meaning*
-would have to be withdrawn. That would leave a useful interchange format and an honest admission — and
-the programme would say so.
+If semantic structure cannot be separated from a private model or an uncontestable ontology, then P-06 fails
+for the semantic layer specifically: RVR could still represent *content*, but its claim to represent
+*meaning* would have to be withdrawn. That would leave a useful interchange format and an honest
+admission — and the programme would say so. If it can be separated only by adopting an ontology that
+independent parties will not accept, the failure is social rather than technical, and no less fatal.
 
 If invariants cannot be stabilised across encodings, then "structure survives editing" (P-08) becomes a
 property of tooling rather than of representation, which changes where the engineering effort belongs.

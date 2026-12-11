@@ -3,10 +3,13 @@
 
 from __future__ import annotations
 
+import os
+from pathlib import Path
+
 from PIL import Image, ImageDraw, ImageFont
 
-BASE = "/home/zardoz/BlackRiverAI/RVR/assets/branding"
-FONTS = "/usr/share/fonts/opentype/inter"
+BASE = str(Path(__file__).resolve().parent.parent / "assets" / "branding")
+FONTS = os.environ.get("RVR_FONT_DIR", "/usr/share/fonts/opentype/inter")
 
 INK = (250, 250, 250)
 MUTED = (158, 158, 158)

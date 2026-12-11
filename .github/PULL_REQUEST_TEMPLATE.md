@@ -34,6 +34,8 @@
 - [ ] This change contains **no syntax, grammar, byte layout, codec, or RVR implementation**.
 - [ ] I have **not** invented an expansion for "RVR".
 - [ ] No capability statement is made without a corresponding decision record.
+- [ ] Any design claim depends only on components that are openly specified, licensed, versioned, and reproducible — not on a private checkpoint or hosted service.
+- [ ] Any efficiency claim names the objectives it improved and the ones it worsened (see `RESEARCH.md#4-the-objective-vector`).
 - [ ] Every reference is real and checked against a primary source, or marked `verification pending`.
 - [ ] Registers remain append-only; nothing was deleted, only retired with a reason.
 - [ ] `python3 scripts/check-links.py` passes.

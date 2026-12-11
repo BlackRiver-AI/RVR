@@ -43,11 +43,15 @@ The programme has to be specific about what kind of interoperability it offers.
   fragmentation with better manners.
 - Whether translation losses can be classified and declared (RQ-802) — a taxonomy of losses would be a
   genuine contribution even if RVR never ships.
-- How to handle content whose meaning is carried by a specific implementation's quirks: emoji
-  rendering, font substitution, audio loudness conventions, subtitle timing tolerances. These are not
-  edge cases; they are most real-world content.
-- Whether an extension must be *semantically inert* to unknown readers (forward compatibility) or may
-  be safely ignorable. The choice determines whether old readers lose information silently.
+- Whether a consumer can understand, at the point of use, what a translation lost. If losses are only
+  legible to specialists, interoperability becomes a class privilege.
+- Whether a neural component can be translated at all: a learned latent has no natural mapping to a legacy
+  format, and "decode then re-encode" may be the only path — with the losses that implies.
+- How to handle content whose meaning is carried by a specific implementation's quirks: emoji rendering,
+  font substitution, audio loudness conventions, subtitle timing tolerances. These are not edge cases;
+  they are most real-world content.
+- Whether an extension must be *semantically inert* to unknown readers (forward compatibility) or may be
+  safely ignorable. The choice determines whether old readers lose information silently.
 
 ## Tensions with other areas
 

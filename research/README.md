@@ -8,12 +8,21 @@ architecture**.
 |---|---|---|
 | [Information theory](information-theory/README.md) | 1xx | What are the fundamental costs of unified representation? |
 | [Semantic representation](semantic-representation/README.md) | 2xx | Can meaning be represented without a particular model or ontology? |
-| [Neural compression](neural-compression/README.md) | 3xx | How may learned models be used without becoming the format? |
-| [Multimodal unification](multimodal-unification/README.md) | 4xx | Is there a shared substrate across modalities? |
+| [Neural compression](neural-compression/README.md) | 3xx | How may learned models be used without becoming private dependencies? |
+| [Multimodal unification](multimodal-unification/README.md) | 4xx | Is there a shared substrate across modalities, and at what depth? |
 | [Human readability](human-readability/README.md) | 5xx | Can legibility survive efficiency? |
 | [Model independence](model-independence/README.md) | 6xx | What does model independence mean, formally? |
 | [Fidelity and reconstruction](fidelity-and-reconstruction/README.md) | 7xx | How are exactness and generation declared and verified? |
 | [Interoperability](interoperability/README.md) | 8xx | How does a new substrate avoid reproducing fragmentation? |
+
+Two commitments run through every area:
+
+1. **Post-AI framing.** Intelligence is assumed to be part of computing infrastructure, not an add-on to
+   formats designed without it. Neural components are neither excluded nor privileged; they are judged by
+   whether they can be specified, licensed, versioned, and reproduced.
+2. **Multi-objective accounting.** No area may claim "efficiency" without naming which objectives improved
+   and which worsened. The twelve objectives are defined in
+   [`../RESEARCH.md#4-the-objective-vector`](../RESEARCH.md#4-the-objective-vector).
 
 ## Registers
 

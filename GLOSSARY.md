@@ -93,15 +93,52 @@ used instead of "decoding" where the process may be generative.
 
 ## Independence
 
-**Model independence** — used in this programme in three distinct senses, which must not be conflated:
+**Model independence** — used in this programme in four distinct senses, which must not be conflated:
 
-1. *definition independence* — the specification does not name a model;
-2. *availability independence* — decoding does not require a model to be present;
-3. *quality independence* — decoded quality does not depend materially on which model is used.
+1. *definition independence* — the specification does not name a private artefact;
+2. *availability independence* — decoding does not require a component that cannot be obtained;
+3. *reproducibility independence* — an independent party can rebuild or reproduce the required
+   behaviour from public artefacts;
+4. *quality independence* — decoded quality does not depend materially on which conforming component is
+   used.
 
-The programme currently aims for (1) and (2), and treats (3) as an open empirical question
-([RQ-601](research/QUESTIONS.md#rq-601)). A claim of "model independence" without stating which sense is
-incomplete.
+The programme treats (1) and (2) as requirements, (3) as the central technical question
+([RQ-604](research/QUESTIONS.md#rq-604)), and (4) as an open empirical question. **Independence does not
+mean the absence of models.** A claim of "model independence" without stating which sense is incomplete.
+
+**Neural component** — any learned artefact a representation depends on: weights, a learned transform, a
+learned prior, or a learned decoder. The programme does not privilege or exclude these; it asks whether
+they can be specified.
+
+**Standardised neural component** — a neural component that is openly specified (architecture,
+parameters or a reproducible training procedure, preprocessing, numerical tolerances), openly licensed,
+immutably versioned, and covered by conformance tests. Proposed as the condition under which a learned
+component is part of a format rather than a dependency ([H-09](research/HYPOTHESES.md#h-09--a-standardised-open-neural-component-can-be-normative-without-reintroducing-model-dependence)).
+
+**Reproducible** — of a component or a decode path: obtainable by a third party from public artefacts, and
+producing behaviour within the declared tolerance. Reproducibility, not the absence of computation, is the
+archival requirement (P-10, [H-06](research/HYPOTHESES.md#h-06--archival-integrity-requires-reproducibility-not-the-absence-of-learned-components)).
+
+**Reference decoder** — a normative or informative implementation used to define and test behaviour. Its
+existence does not make an undocumented implementation normative.
+
+**Conformance** — the property of an implementation that satisfies the specified behaviour within the
+declared tolerances and passes the conformance suite. Tolerance-based conformance is a real option, not a
+failure.
+
+**Objective vector** — the set of twelve quantities the programme tracks: storage size, semantic
+preservation, AI comprehension cost, AI generation cost, token efficiency, computational requirements,
+energy consumption, human readability, editing cost, reconstruction fidelity, cross-modal
+interoperability, and consumer accessibility. Defined in
+[`RESEARCH.md`](RESEARCH.md#4-the-objective-vector).
+
+**Work compression** — the hypothesis that a representation can reduce the total work required to
+understand, manipulate, transmit, and reconstruct information, not only its size
+([H-10](research/HYPOTHESES.md#h-10--a-representation-can-reduce-total-work-not-only-size)). Not a result.
+
+**Post-AI** — describing a design made under the assumption that intelligence is part of computing
+infrastructure, rather than a format retrofitted to accommodate it. Used here as a framing, not as a claim
+about any particular system.
 
 **Hardware independence** — decoding does not presuppose a particular accelerator, instruction set,
 vendor, or cloud region. Bounded in practice by [RQ-303](research/QUESTIONS.md#rq-303).
@@ -133,8 +170,8 @@ source and distortion measure. The governing formalism in
 **Registered experiment** — an experiment whose procedure, baselines, metrics, and decision rule were
 published before results existed.
 
-**Finding** — a result from a registered experiment that has survived adversarial review. Not a
-proposal, and not a decision.
+**Finding** — a result from a registered experiment that has survived independent review, or one that is
+labelled `preliminary` pending it. Not a proposal, and not a decision.
 
 **Proposal** — a design argument, with a falsifiable claim and an evidence plan. Not a specification.
 

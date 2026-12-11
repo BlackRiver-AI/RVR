@@ -1,142 +1,109 @@
 # Governance
 
-> **Status: interim.** This document describes how the repository is currently run, not how it will be
-> run if RVR becomes a standard. Several fundamental questions are **unresolved and reserved for the
-> founder**. They are listed explicitly at the end, and nothing in this document should be read as
-> settling them.
+> **Status: interim.** This document describes how the repository is run today, while the research is
+> being framed. It is deliberately light. Rigour comes from the evidence standards, not from the
+> paperwork. Several questions remain reserved for the founder and are listed at the end.
 
-## 1. Current stewardship
+## 1. Stewardship
 
 RVR is an initiative of **BlackRiver AI Ltd**, founded and currently led by its founder. During the
 founding research phase the repository operates under **founder stewardship**:
 
-- The founder holds final authority over the founding principles, the research direction, naming,
-  licensing, and any change that constrains future architecture.
-- Day-to-day editorial work — merging questions, hypotheses, proposals, experiments, corrections — is
-  delegated to maintainers, who may be human or, for mechanical tasks, automated.
-- Maintainers act within the rules in this document and in
-  [`CONTRIBUTING.md`](CONTRIBUTING.md). They do not hold authority over architecture.
+- The founder holds final authority over naming, licensing, governance, and any commitment that would
+  constrain the future architecture.
+- Everyone else — maintainers, contributors, invited researchers, AI agents — may propose, write, test,
+  review, and argue without seeking approval in advance.
+- Maintainers handle merges and housekeeping. They do not hold architectural authority.
 
-This is an interim arrangement. It exists because a research programme needs a decision-maker while its
-premises are still being formed, and because pretending otherwise would be a fiction.
+The arrangement exists because a research programme needs a decision-maker while its premises are still
+being formed. It is interim: the intent, subject to founder approval, is that a mature RVR would be held
+by a neutral body that no single company — including BlackRiver AI — can unilaterally control.
 
-## 2. The intended direction
+## 2. Decisions, in three classes
 
-Subject to founder approval, the programme's stated intent is:
+### Everyday decisions (Class 1) — no approval needed
 
-1. **Open specification.** Any future RVR specification should be publicly available, implementable
-   without permission or payment, and free of per-implementation royalties.
-2. **Neutral stewardship.** As the programme matures, stewardship should move to a structure that no
-   single company — including BlackRiver AI — can unilaterally control. Candidate structures include a
-   recognised standards body, an independent foundation, or a community trust. The choice is
-   unresolved.
-3. **Implementation-neutral governance.** No implementation, vendor, or model provider should be able
-   to define the standard by fiat.
+Questions, hypotheses, area notes, proposals, experiment registrations and results, corrections, new
+tooling, documentation, templates, issue triage.
 
-These are intentions, not commitments that have been made. They are recorded so that the programme can
-be held to them.
+**Who decides:** anyone may write; maintainers merge. Disagreement is resolved by argument in the pull
+request, not by permission.
+**Record:** the pull request and its discussion.
 
-## 3. Decision classes
+### Institutional decisions (Class 2) — maintainers, with the founder informed
 
-Every substantive decision falls into one of three classes. The class determines who may decide and
-what evidence is required.
+Changes to shared process, new research areas, changes to the contribution or review model, additions to
+the register conventions, adoption of a citation standard.
 
-### Class 1 — Editorial and reversible
+**Who decides:** maintainers, after a public discussion in an issue or discussion thread. If the founder
+objects, the change waits.
+**Record:** an entry in [`decisions/`](decisions/README.md), marked `Class 2`.
 
-Examples: adding a question, correcting a reference, clarifying wording, renaming a file, adding an
-issue template, merging a completed experiment record.
+### Foundational decisions (Class 3) — founder only
 
-**Who:** maintainers.
-**Evidence:** ordinary review.
-**Log:** pull request history. Not recorded as an ADR unless it changes a convention.
+Choosing or changing the licence; naming or expanding the RVR acronym; adopting a governance model or a
+stewardship body; committing to an architecture, syntax, data model, or specification; transferring
+stewardship.
 
-### Class 2 — Institutional and structural
+**Who decides:** the founder, after whatever advice they choose to take.
+**Record:** an entry in [`decisions/`](decisions/README.md), marked `Class 3`, with the rationale and the
+advice received.
 
-Examples: adopting a code of conduct revision, adopting a citation policy, introducing a review
-process, creating a new research area, changing the decision-class definitions.
-
-**Who:** founder, after public discussion, or maintainers with explicit founder delegation.
-**Evidence:** a proposal, a discussion period, and a written rationale.
-**Log:** an ADR in [`decisions/`](decisions/README.md), plus a governance note where relevant.
-
-### Class 3 — Fundamental
-
-Examples: changing a founding principle; selecting a license; adopting a governance model; naming or
-expanding the RVR acronym; defining a syntax, format, or data model; committing to a technical
-architecture; transferring stewardship.
-
-**Who:** **the founder alone.** Community input is invited and recorded, but the decision is the
-founder's.
-**Evidence:** the founder's written rationale, the advice received, and the reasons for departing from
-it if applicable.
-**Log:** an ADR, marked as a Class 3 decision, and a note in this document if it changes governance.
-
-No maintainer, contributor, agent, or automated process may make a Class 3 decision. A Class 3 change
+No maintainer, contributor, or automated process may make a foundational decision. A foundational change
 made without founder approval is invalid and will be reverted.
 
-## 4. How decisions are made in practice
+## 3. How disagreement is handled
 
-1. **Proposal or issue.** The change is stated, with its motivation.
-2. **Discussion.** A minimum comment period applies for Class 2 and 3 matters. There is no fixed
-   duration during the founding phase; the founder may close discussion when the arguments have been
-   heard.
-3. **Advice.** Maintainers and contributors give a recommendation, with reasons. Dissent is recorded.
-4. **Decision.** The appropriate authority decides and records the rationale.
-5. **Record.** The decision is written down before it is acted on. Undocumented decisions do not exist.
+- Argue in the open, on the artefact, with evidence where evidence exists.
+- A rejected proposal stays in the repository with the reasons. Deletion destroys the record of what was
+  considered.
+- Dissent is recorded in the decision entry. A decision that hides its opposition is a weaker decision.
+- Consensus is welcome and is not required. Claiming a consensus that does not exist is worse than
+  admitting that one person decided.
 
-**Consensus is sought, not required.** This is stated plainly because the alternative — claiming
-consensus that does not exist — is worse than admitting a decision was made by one person.
+## 4. Artificial intelligence in governance
 
-## 5. Contribution and review
-
-Review is by technical merit, reproducibility, and evidence. Human and AI contributions are held to the
-same standard. See [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`AGENTS.md`](AGENTS.md).
-
-Reviewers must disclose conflicts of interest: employment by a competing standards effort, financial
-interest in a format or codec, or authorship of a proposal under review. A disclosed conflict does not
-disqualify a reviewer; an undisclosed one does.
-
-## 6. Artificial intelligence in governance
-
-AI systems may contribute research, review, draft documents, and run experiments. They may not:
+AI systems may research, draft, review, run experiments, and argue. They may not:
 
 - hold decision authority in any class;
 - vote, sign off, or act as a required approver;
 - be the sole accountable party for a contribution.
 
-Every AI-assisted contribution requires an accountable human. The reason is not distrust of machine
-judgement; it is that accountability must attach to someone who can be held responsible, and that
-requirement is a condition of the programme's credibility.
+Every AI-assisted contribution needs an accountable human. That is a credibility requirement, not a
+statement about machine capability. AI contributions may be credited where their role is disclosed and a
+human accepts responsibility for the result.
 
-AI systems may, however, be cited as contributors where their contribution is disclosed — for example,
-as the author of an analysis that a human has verified and accepted responsibility for.
+## 5. Conflicts of interest
 
-## 7. Amendments to this document
+Reviewers and decision-makers disclose employment by a competing standards effort, financial interest in
+a format or codec, or authorship of the proposal under review. A disclosed conflict does not disqualify
+anyone; an undisclosed one does.
 
-This document may be amended by a Class 2 decision, except for the sections on Class 3 authority, which
-require a Class 3 decision.
+## 6. Amendments
 
-## 8. Unresolved questions — reserved for the founder
+Everyday practice changes as needed. This document changes by an institutional decision, except for the
+section on foundational authority, which requires a foundational decision.
 
-The following are **open** and must not be assumed resolved by anything in this repository. They are
-tracked here so that they cannot quietly acquire an answer.
+## 7. Unresolved — reserved for the founder
 
-| # | Question | Why it matters | Status |
-|---|---|---|---|
-| G-1 | Which license will govern the repository and any future specification? | Without a license, no rights are granted and contributions cannot be redistributed; with the wrong one, the open-standard intent is compromised. | **Unresolved** — see [`LICENSE-STATUS.md`](LICENSE-STATUS.md) |
-| G-2 | What governance model will replace founder stewardship, and when? | Determines whether RVR can credibly claim neutrality (P-01). | **Unresolved** |
-| G-3 | Which body, if any, should eventually hold stewardship? | Affects participation by standards bodies, vendors, and researchers. | **Unresolved** |
-| G-4 | What does "RVR" stand for, if anything? | Naming is an architectural act; a premature expansion constrains the design. | **Deliberately undefined** |
-| G-5 | What is the trademark and naming policy? | Necessary before any conformance programme can exist. | **Unresolved** |
-| G-6 | What is the policy on patents and contributions that may be encumbered? | Determines whether the standard can be implemented freely. | **Unresolved** |
-| G-7 | Who funds the programme, and under what conditions? | Affects independence and the credibility of neutrality claims. | **Unresolved** |
-| G-8 | What is the policy on contributions from parties subject to export controls or sanctions? | Legal exposure for all participants. | **Unresolved** |
+These are open and must not be assumed settled by anything in this repository.
 
-Until G-1 and G-2 are resolved, the repository is **not ready for public launch** and must not be
-presented as an open standard.
+| # | Question | Status |
+|---|---|---|
+| G-1 | Approve the three-license structure in [`LICENSING.md`](LICENSING.md) (Apache 2.0 / CC BY 4.0 / CC0 1.0) | **Prepared, approval pending** |
+| G-2 | What governance model replaces founder stewardship, and when? | Unresolved |
+| G-3 | Which body, if any, should eventually hold stewardship? | Unresolved |
+| G-4 | What does "RVR" stand for, if anything? | Deliberately undefined |
+| G-5 | Trademark registration and naming policy | Unresolved |
+| G-6 | Patent policy for the standard and for contributions | Unresolved |
+| G-7 | Funding model, and the independence conditions attached to it | Unresolved |
+| G-8 | Policy on contributions from parties subject to export controls or sanctions | Unresolved |
 
-## 9. Dissolution and continuity
+Until **G-1** is approved, the licensing position is a proposal, not a settled fact. Until **G-2** and
+**G-3** are resolved, the project cannot claim to be governed by anyone other than its founder.
 
-If the initiative is discontinued, the repository and any specification artefacts should be transferred
-to a neutral archival body rather than deleted, so that the questions and negative results remain
-available. This is an intention, not a legal commitment; see G-1 and G-3.
+## 8. Continuity
+
+If the initiative is discontinued, the repository and any specification artefacts should be transferred to
+a neutral archival body rather than deleted, so that the questions and negative results remain available.
+This is an intention, not a legal commitment; see G-1 and G-3.

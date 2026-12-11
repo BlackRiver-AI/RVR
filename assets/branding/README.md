@@ -90,4 +90,4 @@ Both scripts are deterministic and need no network access.
 It is not a logo system for a product, and it does not include a typeface licence, a colour space
 specification, or a trademark registration. Those are part of the unresolved governance and legal work
 described in [`../../GOVERNANCE.md`](../../GOVERNANCE.md) and
-[`../../LICENSE-STATUS.md`](../../LICENSE-STATUS.md).
+[`../../LICENSING.md`](../../LICENSING.md).

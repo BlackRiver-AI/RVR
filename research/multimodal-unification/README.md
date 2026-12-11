@@ -8,8 +8,16 @@ Whether text, images, audio, video, animation, three-dimensional content, struct
 relations can share a representational substrate — not merely a container — and what such a substrate
 would have to provide.
 
-This is the area where the programme's central claim is most likely to be wrong, and it is therefore
-the area most in need of sharp negative results.
+Unification may occur at several levels, and the programme treats them as competing hypotheses rather than
+as a settled hierarchy:
+
+- **relational** — modality-specific payloads, with first-class structure expressing what relates to what;
+- **latent** — a joint representational space, learned or constructed, in which content from different
+  modalities is expressed by comparable structure;
+- **hybrid** — a shared substrate for structure and a modality-specific layer for physics.
+
+This is the area where the programme's central claim is most likely to be wrong, and it is therefore the
+area most in need of sharp negative results.
 
 ## Why it matters here
 
@@ -17,14 +25,16 @@ the area most in need of sharp negative results.
 whether the unification is at the level of *organisation* (what relates to what, what may be edited,
 what is preserved) or only at the level of *packaging* (several conventional files in one envelope).
 
-An envelope is easy and mostly worthless: it moves the fragmentation down one level. A substrate is
-hard, and would have to provide capabilities that wrapping cannot.
+An envelope is easy and mostly worthless: it moves the fragmentation down one level. A substrate is hard,
+and would have to provide capabilities that wrapping cannot. A latent substrate is harder still, because
+it must be *specified and editable*, not merely trained.
 
 ## Questions
 
 - [RQ-401](../QUESTIONS.md#rq-401) — shared substrate or shared container?
 - [RQ-402](../QUESTIONS.md#rq-402) — first-class cross-modal relations.
 - [RQ-403](../QUESTIONS.md#rq-403) — does unification reduce total system complexity?
+- [RQ-404](../QUESTIONS.md#rq-404) — can a latent or non-relational substrate be specified and edited?
 
 ## What is established
 
@@ -44,10 +54,15 @@ hard, and would have to provide capabilities that wrapping cannot.
 
 ## What is open or contested
 
-- Whether relational structure is genuinely modality-independent, or whether "relation" means
-  something incommensurable in each modality. H-04 bets on the former.
+- Whether any substrate — relational, latent, or hybrid — can be specified, edited, and standardised.
+  H-04 bets that a deeper level is achievable; the relational level is the easiest to specify and may be
+  the least powerful.
+- Whether relational structure is genuinely modality-independent, or whether "relation" means something
+  incommensurable in each modality.
 - Whether first-class relations actually beat sidecar metadata at scale (H-07). Intuition says yes;
   intuition is not evidence.
+- Whether a learned latent space can be made *self-describing* enough to be edited and standardised, or
+  whether standardisation always forces a return to explicit symbols (RQ-404).
 - Whether unification reduces or increases total complexity once tooling, expertise, and failure modes
   are counted (RQ-403). A universal format that every tool must implement badly is a net loss.
 - What "compose" means across modalities: can an image region become an operand in an audio edit? If
@@ -75,6 +90,10 @@ hard, and would have to provide capabilities that wrapping cannot.
 3. **Cross-modal composition probe.** Attempt to define a small set of operations that are meaningful in
    at least three modalities (cut, replace, align, annotate, constrain). Document where the definitions
    diverge. Divergence is itself the result.
+4. **Latent substrate probe.** Take a small pretrained multimodal model, extract a joint embedding for a
+   handful of paired samples, and attempt four operations on it: locate, edit, reconstruct, and explain
+   the edit. Measure which operations succeed. This does not test a format; it tests whether the level of
+   unification assumed by H-04 and RQ-404 is even addressable with current tools.
 
 ## What a negative result would mean
 
@@ -86,6 +105,10 @@ explicitly rather than quietly.
 If relations cannot be made first-class at acceptable cost, the programme loses its strongest
 differentiator against existing container formats, and the case for a new representation weakens
 considerably.
+
+If a latent substrate proves uneditable or unstandardisable, unification falls back to structure over
+modality-specific payloads — a weaker but still coherent position, which the programme would have to state
+as the result rather than as the plan.
 
 ## Reading
 

@@ -49,8 +49,10 @@ criticising work and degrading a person.
 ## Reporting
 
 Concerns may be raised with the maintainers through the repository's private reporting channel, or
-directly with the founder. *(A dedicated conduct contact is not yet published. This is an open
-governance item — see [`GOVERNANCE.md`](GOVERNANCE.md) — and must be resolved before public launch.)*
+directly with the founder. *(A dedicated conduct contact has not yet been designated. Until it is, ask for
+a private route through a minimal issue containing no details, or use GitHub's private vulnerability
+reporting. This is an open governance item — see [`GOVERNANCE.md`](GOVERNANCE.md) — and should be resolved
+before the project grows beyond its founding team.)*
 
 Reports will be handled as confidentially as the situation allows. The person handling a report will
 disclose any conflict of interest and recuse themselves if necessary.

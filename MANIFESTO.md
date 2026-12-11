@@ -32,6 +32,11 @@ RVR begins from a different question:
 > **What would digital information look like if humans and artificial intelligence had designed
 > computing together from the beginning?**
 
+That question is **post-AI** in a specific sense. It is not about adding intelligence to formats designed
+without it, and it is not about replacing human expression with machine output. It is about what
+representation becomes when intelligence is assumed to be part of the pipeline from the start — as
+reader, as writer, as interpreter, as reconstructor.
+
 ## II. What we refuse
 
 We refuse to begin with the answer.
@@ -48,6 +53,12 @@ must earn its place through evidence.
 We refuse to assume that decoding requires a large language model, a particular neural architecture,
 a particular vendor, a particular accelerator, or a network connection. A representation that can
 only be read by its author is not a lingua franca. It is a private dialect with good marketing.
+
+But we also refuse the opposite assumption — that the absence of neural networks is a virtue. A
+component that is openly specified, openly licensed, versioned, and reproducible by anyone is not a
+dependency; it is part of the format. What we reject is *private* computation determining what a file
+means, not computation itself. If a neural decoder turns out to be the best way to read information, the
+ambition requires us to specify it well enough that anyone can rebuild it.
 
 We refuse to confuse ambition with achievement. It is easy to describe a format that unifies
 everything; it is difficult to design one that survives contact with rate–distortion theory, with
@@ -77,6 +88,13 @@ Whether the accounting actually favours such a representation is an empirical qu
 one. It may be that the cost of explicit structure always exceeds the cost of implicit redundancy, at
 which point the wager fails and the fragmented landscape is vindicated. We would rather discover that
 with evidence than assume the opposite out of enthusiasm.
+
+This is why the programme measures twelve objectives rather than one. Storage is cheap in some places and
+expensive in others; comprehension is expensive everywhere; energy is invisible until it is billed.
+A representation that is smaller but requires more work to understand has moved a cost, not removed it.
+The wager is that some designs move costs in the right direction — that the *work* of understanding,
+transforming, transmitting, and reconstructing information can be compressed, not only its size. We do not
+know that. It is the most interesting thing we could be wrong about.
 
 ## IV. What we owe
 

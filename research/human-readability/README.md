@@ -20,6 +20,11 @@ already committed.
 Legibility is also a *safety* property. A format that nobody can inspect is a format in which mistakes
 and manipulation are undetectable.
 
+Legibility is one of twelve objectives, not a veto over the others. The programme's claim is that it can
+be improved at a measurable price — not that it must be maximised at any cost. A representation that is
+opaque to a user but auditable by a trusted procedure is a failure of P-11; one that is legible but
+unusable on a low-end device is a failure of P-07. Both count.
+
 ## Questions
 
 - [RQ-501](../QUESTIONS.md#rq-501) — what makes a representation editable by a non-engineer, measurably?

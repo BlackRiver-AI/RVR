@@ -3,6 +3,10 @@
 This document describes what RVR is trying to learn, how it intends to learn it, and what it refuses
 to claim while learning. It is the map; the registers are the territory.
 
+RVR is a **post-AI** programme. It assumes intelligence is part of computing infrastructure, rather than
+something to be bolted onto representations designed without it. That assumption changes which questions
+are worth asking; it does not answer any of them.
+
 - Question register: [`research/QUESTIONS.md`](research/QUESTIONS.md)
 - Hypothesis register: [`research/HYPOTHESES.md`](research/HYPOTHESES.md)
 - Method: [`research/METHODOLOGY.md`](research/METHODOLOGY.md)
@@ -15,8 +19,8 @@ to claim while learning. It is the map; the registers are the territory.
 RVR studies a single question with many faces:
 
 > Under what conditions can a single representation of digital information serve human comprehension
-> and machine interpretation simultaneously, across modalities, without depending on a particular
-> model, vendor, or hardware family?
+> and machine interpretation simultaneously, across modalities, without depending on a private,
+> unavailable, or irreproducible component?
 
 This decomposes into several distinguishable problems, which are often conflated and should not be:
 
@@ -27,10 +31,11 @@ This decomposes into several distinguishable problems, which are often conflated
    claim kept honest?
 4. **Reconstruction.** Who or what turns the representation back into something experienceable, and
    with what guarantees?
-5. **Governance.** Who decides what the representation means when interpretations diverge?
+5. **Cost.** What does the whole lifecycle cost in bytes, tokens, compute, energy, and human effort?
+6. **Governance.** Who decides what the representation means when interpretations diverge?
 
 A design that answers (1) brilliantly and (3) not at all is a codec. A design that answers (3)
-eloquently and (1) not at all is a philosophy. RVR is only interesting if all five are addressed
+eloquently and (1) not at all is a philosophy. RVR is only interesting if all six are addressed
 together, and the honesty of the programme depends on measuring them separately.
 
 ## 2. Method
@@ -61,15 +66,50 @@ deliberately overlapping: a result in one typically constrains another.
 | Area | What it asks | Why it can invalidate the programme |
 |---|---|---|
 | [Information theory](research/information-theory/README.md) | What are the fundamental costs of unified representation? | If unification carries an irreducible overhead, the premise fails. |
-| [Semantic representation](research/semantic-representation/README.md) | Can meaning be represented model-independently? | If semantics cannot be separated from a model, P-06 fails. |
-| [Neural compression](research/neural-compression/README.md) | How may learned components be used without becoming the format? | If decoding efficiency requires a fixed model, P-06 and P-10 fail. |
-| [Multimodal unification](research/multimodal-unification/README.md) | Is there a shared substrate across modalities? | If only an envelope is possible, RVR is a container, not a language. |
+| [Semantic representation](research/semantic-representation/README.md) | Can meaning be represented without a private model or a contested ontology? | If not, the claim to represent meaning must be withdrawn. |
+| [Neural compression](research/neural-compression/README.md) | How may learned components be used without becoming private dependencies? | If a required component cannot be reimplemented by an independent party, P-06 and P-10 fail. |
+| [Multimodal unification](research/multimodal-unification/README.md) | Is there a shared substrate across modalities, and at what depth? | If only an envelope is possible, RVR is a container, not a language. |
 | [Human readability](research/human-readability/README.md) | Can legibility survive efficiency? | If not, P-02 and P-11 fail. |
 | [Model independence](research/model-independence/README.md) | What does independence mean formally? | Without a definition, P-06 is unfalsifiable. |
 | [Fidelity and reconstruction](research/fidelity-and-reconstruction/README.md) | How are exactness and generation declared and verified? | Without this, "AI-native" becomes an excuse for unverifiable output. |
 | [Interoperability](research/interoperability/README.md) | How does a new substrate avoid repeating fragmentation? | If translation is inherently lossy, unification may be a mirage. |
 
-## 4. Cross-cutting problems
+## 4. The objective vector
+
+Traditional representations optimise one thing: how few symbols carry a given signal at a given fidelity.
+That is a real and important objective. It is not the only one, and in a world where intelligence is part
+of the pipeline it may not be the dominant one.
+
+RVR investigates whether a representation can improve on **twelve objectives at once**:
+
+| # | Objective | What it costs or measures |
+|---|---|---|
+| 1 | **Storage size** | Bytes on disk, at a stated fidelity |
+| 2 | **Semantic information preservation** | What survives of meaning, not just of samples |
+| 3 | **AI comprehension cost** | Tokens, context, and inference needed to read the content |
+| 4 | **AI generation cost** | Work needed to produce content in the representation |
+| 5 | **Token efficiency** | Cost under a named tokenizer, which is not the same as bit cost |
+| 6 | **Computational requirements** | FLOPs, memory, latency at encode and decode |
+| 7 | **Energy consumption** | Joules per operation, including amortised encode cost |
+| 8 | **Human readability** | Whether a person can inspect and correct the content |
+| 9 | **Editing and transformation cost** | Work to change one thing, or convert between representations |
+| 10 | **Reconstruction fidelity** | Declared and verified, not assumed |
+| 11 | **Cross-modal interoperability** | Whether content from different modalities can be related, composed, and translated |
+| 12 | **Consumer accessibility** | Whether an ordinary person on an ordinary device can use it |
+
+The ambition is therefore not only to compress information, but to investigate whether the **amount of
+work required to understand, manipulate, transmit, and reconstruct it** can be compressed as well. The
+programme calls this *work compression*, and it is a hypothesis (H-10), not a result.
+
+Two consequences follow, and they constrain everything else:
+
+- **Efficiency claims become vector claims.** "Smaller" is one number out of twelve. A representation that
+  halves file size while doubling decode energy has not obviously improved anything, and must say so.
+- **The objectives conflict.** Some of the conflicts are structural (P-02 against P-09, P-06 against P-07);
+  others may be artefacts of current technology and may dissolve. Which is which is an empirical question,
+  and RQ-105 asks whether the frontier is degenerate.
+
+## 5. Cross-cutting problems
 
 These appear in every area and are tracked separately because they are where naive designs fail.
 
@@ -85,17 +125,24 @@ that use the phrase must define their own and defend it. See RQ-703.
 
 **Incremental editing.** Editing a representation must be local, predictable, and reversible where
 required. This constrains every structural choice, and it interacts badly with monolithic neural
-encodings.
+encodings — which is one reason deep unification and edit locality are in tension.
 
 **Deterministic reproduction.** Bit-exactness is achievable for specified decoders and unachievable in
-general for generative ones. The programme must decide, per use case, which is required — and record
-that decision rather than assuming it.
+general for floating-point neural inference. The programme must decide, per use case, whether it requires
+exactness, reproducibility within a tolerance, or generative adaptation — and record that decision rather
+than assuming it (RQ-604, RQ-702).
 
 **Hardware independence.** A baseline decoder for consumer hardware bounds the complexity of any
-universal representation. This bound is a design constraint, not an optimisation target.
+universal representation. This bound is a design constraint, not an optimisation target. It also creates
+the case for cost prediction before decoding (H-11).
 
-**Archival integrity.** Information intended to last decades cannot depend on a model checkpoint that
-will be unavailable in five years. See P-10 and RQ-602.
+**Energy and compute.** Every byte saved by more expensive decoding is a trade, and the trade is invisible
+unless it is measured. The programme treats encode and decode energy as first-class objectives, with the
+measurement difficulties stated rather than hidden.
+
+**Archival integrity.** Information intended to last decades cannot depend on a component that nobody can
+reconstruct. A documented, openly licensed, versioned component — neural or not — can pass that test; a
+hosted service cannot. See P-10, H-06 and RQ-602.
 
 **Accessibility.** A representation that ordinary people cannot use is not a lingua franca, whatever
 its theoretical properties. Accessibility is also a hard technical constraint: it forbids designs
@@ -109,7 +156,7 @@ feature.
 mode: it grows dialects until it is a family. RVR must decide, early, what makes an extension
 legitimate.
 
-## 5. Known limits and how we treat them
+## 6. Known limits and how we treat them
 
 The programme is constrained by results that are not ours to overturn. We state them plainly, and we
 distinguish them from our own conjectures.
@@ -129,7 +176,8 @@ verification carries the burden of proof. *Established result, open analogy.*
 **No free lunch.** No single representation can be optimal for every distribution of information. Any
 universal design is therefore a compromise, and the interesting question is which compromises are
 acceptable. *Established in the learning-theoretic sense; the transfer to representation design is our
-interpretation.*
+interpretation.* The twelve-objective case is worse: no representation can be optimal across all of them,
+which is why the frontier (RQ-105) matters more than any single score.
 
 **Evaluation.** Human judgement is noisy, model judgement is biased toward its own training, and
 neither is a ground truth for "understanding". Metrics in this space are contested, and inventing a
@@ -137,7 +185,7 @@ metric is itself a research act requiring justification.
 
 We will not present any of the above as an obstacle we have overcome. They are the terrain.
 
-## 6. What counts as progress
+## 7. What counts as progress
 
 Progress is a documented change in what the programme can justify, not a document that sounds more
 confident than the last one.
@@ -153,7 +201,7 @@ Concretely, one of:
 
 Adding vocabulary, diagrams, or ambition is not progress.
 
-## 7. Research ethics and evidence norms
+## 8. Research ethics and evidence norms
 
 - **No fabricated results, citations, or benchmarks.** A citation must be checked against the primary
   source before it is used to support a claim. Unverified references are marked as such.
@@ -166,7 +214,7 @@ Adding vocabulary, diagrams, or ambition is not progress.
 - **No prestige shortcuts.** A result does not become true because a well-known lab produced it, and
   it does not become false because an unknown contributor did.
 
-## 8. What the programme will not do
+## 9. What the programme will not do
 
 - It will not publish a format specification before the evidence base exists.
 - It will not claim to have solved universal representation, semantic compression, or model
@@ -177,18 +225,19 @@ Adding vocabulary, diagrams, or ambition is not progress.
   particular product.
 - It will not treat the absence of a counterexample as a proof.
 
-## 9. Current state
+## 10. Current state
 
 As of the founding research phase:
 
 | Element | State |
 |---|---|
 | Founding principles | Stated, subject to founder approval |
-| Research questions | 27 registered, none resolved |
-| Hypotheses | 8 registered, all untested |
+| Research questions | 32 registered, none resolved |
+| Hypotheses | 11 registered, all untested |
 | Experiments | None run |
 | Proposals | None submitted |
-| Decisions | 2 recorded (process and scope) |
+| Decisions | 4 recorded (process, scope, licensing proposal, governance simplification) |
+| Licensing | Three-license structure prepared, founder approval pending |
 | Specification | Does not exist |
 | Implementations | None, by design |
 

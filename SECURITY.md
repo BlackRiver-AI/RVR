@@ -66,8 +66,9 @@ If decoding can invoke learned components, then the weights, the runtime, and th
 part of the attack surface. Substituted or tampered weights change output; a compromised runtime can
 execute arbitrary code.
 
-*Design implication:* learned components must be optional, substitutable, and integrity-checked, with
-a documented non-learned path (P-06, P-10).
+*Design implication:* every required learned component must be specified, reproducibly obtainable, integrity-
+checked, and covered by conformance tests; optional components must degrade rather than fail. A component
+nobody else can rebuild is a supply-chain risk even if its weights are public (P-06, P-10, RQ-604).
 
 ### 3. Adversarial and perceptual manipulation
 

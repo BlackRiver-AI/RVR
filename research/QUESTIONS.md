@@ -21,6 +21,8 @@ reconstruction, `8xx` interoperability. Numbers are never reused.
 | [RQ-102](#rq-102) | Can a single rate–distortion formalism cover text, images, audio, and structured data, or does modality-specific structure forbid unification at the level of coding theorems? | Information theory | open |
 | [RQ-103](#rq-103) | What is the marginal cost, in bits and in tokens, of explicit semantic structure compared with implicit statistical redundancy, and in which regimes is explicitness nearly free? | Information theory | open |
 | [RQ-104](#rq-104) | Is machine-optimal encoding necessarily in conflict with human legibility, or can the two objectives be Pareto-improved by a different structural decomposition? | Information theory | open |
+| [RQ-105](#rq-105) | What is the achievable frontier when storage, semantic preservation, comprehension cost, generation cost, token count, compute, energy, edit cost, fidelity, and interoperability are optimised together — and does the frontier collapse? | Information theory | open |
+| [RQ-106](#rq-106) | Can the total work required to understand, transform, transmit, and reconstruct information be defined and measured as a single quantity, or only as a vector? | Information theory | open |
 | [RQ-201](#rq-201) | Is there a modality-independent unit of meaning that can be represented, edited, and reconstructed without appealing to a particular model? | Semantic representation | open |
 | [RQ-202](#rq-202) | Which invariants must survive representation in order for semantic structure to be preserved across edits? | Semantic representation | open |
 | [RQ-203](#rq-203) | Can semantic structure be made explicit without adopting a contested ontology — and if not, what is the minimum commitment consistent with interoperability? | Semantic representation | open |
@@ -31,12 +33,15 @@ reconstruction, `8xx` interoperability. Numbers are never reused.
 | [RQ-401](#rq-401) | Is there a common structural substrate across modalities, or only a common container for modality-specific payloads? | Multimodal unification | open |
 | [RQ-402](#rq-402) | How should cross-modal relations be represented so that they are first-class rather than attached metadata? | Multimodal unification | open |
 | [RQ-403](#rq-403) | Does unification reduce total system complexity relative to specialised formats, and under what conditions does it increase it? | Multimodal unification | open |
+| [RQ-404](#rq-404) | Can a joint latent or otherwise non-relational substrate be specified, edited, and standardised — or does standardisation inevitably force a return to explicit symbolic structure? | Multimodal unification | open |
 | [RQ-501](#rq-501) | What makes a representation inspectable and editable by a non-engineer, and can that property be measured rather than asserted? | Human readability | open |
 | [RQ-502](#rq-502) | Can a human-readable view and a token-efficient view be projections of one canonical structure without duplicating content? | Human readability | open |
 | [RQ-503](#rq-503) | How should a representation degrade when edited by hand, partially, or incorrectly? | Human readability | open |
 | [RQ-601](#rq-601) | What does it mean, formally, for a representation to be independent of a model, given that decoding may use learned components? | Model independence | open |
 | [RQ-602](#rq-602) | How can a representation remain decodable when its preferred models are unavailable, deprecated, or lost? | Model independence | open |
 | [RQ-603](#rq-603) | Can model-agnostic decoding be achieved without collapsing to raw samples and forfeiting structural information? | Model independence | open |
+| [RQ-604](#rq-604) | What must be true of a neural component for it to be a normative part of a format — specification, licensing, versioning, numerical determinism, conformance, substitution? | Model independence | open |
+| [RQ-605](#rq-605) | Can a representation expose enough structure for a consumer device to predict decode cost — time, memory, energy — before decoding? | Model independence | open |
 | [RQ-701](#rq-701) | How should exact, bounded, and generative fidelity be declared, negotiated, and verified within one representation? | Fidelity and reconstruction | open |
 | [RQ-702](#rq-702) | What is the correct notion of deterministic reproduction when reconstruction is generative? | Fidelity and reconstruction | open |
 | [RQ-703](#rq-703) | Can reconstruction error be characterised semantically rather than only numerically? | Fidelity and reconstruction | open |
@@ -104,6 +109,38 @@ theorem showing the frontier is degenerate.
 
 **Related.** H-02 · [Area notes](information-theory/README.md)
 
+### RQ-105
+
+**Question.** What is the achievable frontier when storage, semantic preservation, comprehension cost,
+generation cost, token count, compute, energy, edit cost, fidelity, and interoperability are optimised
+together — and does the frontier collapse?
+
+**Why it is hard.** The objectives are measured in incompatible units (bytes, joules, seconds, tokens,
+human minutes, distortion), several are only defined relative to a task, and some are in direct conflict.
+A frontier requires an ordering or a weighting, and any weighting is a value judgement smuggled into a
+measurement.
+
+**What would answer it.** A measured Pareto set for at least two content classes and two device classes,
+with the weighting scheme stated and its sensitivity reported; and a demonstration that at least one
+region of the frontier is not dominated.
+
+**Related.** H-10 · [Area notes](information-theory/README.md)
+
+### RQ-106
+
+**Question.** Can the total work required to understand, transform, transmit, and reconstruct information
+be defined and measured as a single quantity, or only as a vector?
+
+**Why it is hard.** "Work" spans physical work (joules, FLOPs, bytes moved), machine work (tokens, decode
+time), and human work (minutes, errors, cognitive load). Aggregating them requires exchange rates that
+are contextual, and any single number will hide the trade it made.
+
+**What would answer it.** Either a defensible aggregation with stated exchange rates and sensitivity
+analysis, or a demonstration that no aggregation is stable across contexts — which would itself be a
+useful result, and would force the programme to report vectors rather than scores.
+
+**Related.** H-10, RQ-105 · [Area notes](information-theory/README.md)
+
 ### RQ-201
 
 **Question.** Is there a modality-independent unit of meaning that can be represented, edited, and
@@ -164,10 +201,12 @@ demonstration that different decoders can legitimately resolve differently while
 independence at the format level?
 
 **Why it is hard.** "The format" and "the decoder" are not cleanly separable once decoding is a learned
-process. A layered account is needed in which dependence is localised and declared.
+process. A layered account is needed in which dependence is localised and declared — and in which a
+standardised, reproducible component counts as part of the format rather than as an external dependency.
 
-**What would answer it.** A formal definition of dependence (RQ-601) plus a design in which every
-learned component is optional, replaceable, and specified by role rather than identity.
+**What would answer it.** A formal definition of dependence (RQ-601) plus a design in which every learned
+component is either optional with a declared degradation path, or normative and reproducible per
+RQ-604.
 
 **Related.** H-03 · [Area notes](neural-compression/README.md)
 
@@ -202,11 +241,14 @@ proposed representation has a viable path at that budget.
 **Question.** Is there a common structural substrate across modalities, or only a common container for
 modality-specific payloads?
 
-**Why it is hard.** The honest prior is that a container is achievable and a substrate is not. The
-programme must be able to distinguish the two, and must be willing to accept the weaker answer.
+**Why it is hard.** The honest prior is that a container is achievable and a deep substrate is not.
+The programme must be able to distinguish the two, and must be willing to accept the weaker answer. A
+middle position is also possible: a substrate that unifies *some* modalities at a deep level and treats
+others as first-class payloads.
 
-**What would answer it.** A structural property (editing, querying, relating, composing) that holds
-uniformly across at least three modalities and cannot be obtained by wrapping their native formats.
+**What would answer it.** A structural property (editing, querying, relating, composing, reconstructing)
+that holds uniformly across at least three modalities and cannot be obtained by wrapping their native
+formats — or a demonstration that no such property exists.
 
 **Related.** H-04, H-07 · [Area notes](multimodal-unification/README.md)
 
@@ -235,6 +277,22 @@ quantities that are hard to measure and easy to under-count.
 scenario in which unification replaces several specialised pipelines.
 
 **Related.** H-07 · [Area notes](multimodal-unification/README.md)
+
+### RQ-404
+
+**Question.** Can a joint latent or otherwise non-relational substrate be specified, edited, and
+standardised — or does standardisation inevitably force a return to explicit symbolic structure?
+
+**Why it is hard.** A learned latent space is not self-describing: its axes have no names, its regions
+have no documented meaning, and an edit in latent space has no predictable semantic effect. Standardisation
+requires agreement on meaning, and meaning is what a latent space does not expose. The counter-argument is
+that a latent space plus a specified mapping to interpretable structure is exactly such a specification.
+
+**What would answer it.** A design in which the same latent substrate supports (a) locally editable
+structure, (b) decoding by an independent implementation, and (c) a documented account of what an edit
+does — or evidence that latent editing cannot be made predictable without collapsing into symbols.
+
+**Related.** H-04, RQ-401, RQ-402 · [Area notes](multimodal-unification/README.md)
 
 ### RQ-501
 
@@ -281,9 +339,13 @@ decoding may use learned components?
 
 **Why it is hard.** There are at least three distinct notions — independence of *definition*,
 independence of *availability*, and independence of *quality* — and they have different consequences.
+A fourth question sits underneath: whether a standardised component counts as part of the definition
+(and it should) or as a dependency (and it should not). Conflating these is the most common error in the
+field.
 
 **What would answer it.** A definition with substitutability tests: replace every learned component with
-an alternative and state what is preserved, degraded, or lost.
+an alternative and state what is preserved, degraded, or lost — and a test of whether an independent party
+can obtain or rebuild the required component from public artefacts alone.
 
 **Related.** H-03 · [Area notes](model-independence/README.md)
 
@@ -292,24 +354,30 @@ an alternative and state what is preserved, degraded, or lost.
 **Question.** How can a representation remain decodable when its preferred models are unavailable,
 deprecated, or lost?
 
-**Why it is hard.** A minimal decoder must be defined in advance, and any optional learned enhancement
-must be documented such that its absence is a degradation rather than a failure.
+**Why it is hard.** A minimal decoder must be defined in advance, and every required component must be
+documented such that its absence is a declared degradation rather than a silent failure. If a component
+is required and irreplaceable, the representation inherits that component's lifespan, whatever its
+license says.
 
-**What would answer it.** A demonstrated decode path using only documented, non-learned procedures, with
-measured quality loss against the preferred path.
+**What would answer it.** A demonstrated decode path using only documented, obtainable artefacts — with
+the measured quality loss, if any, against the preferred path, and a stated plan for the component's
+long-term availability.
 
 **Related.** H-06 · [Area notes](model-independence/README.md)
 
 ### RQ-603
 
-**Question.** Can model-agnostic decoding be achieved without collapsing to raw samples and forfeiting
-structural information?
+**Question.** Can decoding avoid any single irreplaceable model while preserving structure — rather than
+collapsing either to raw samples or to one required checkpoint?
 
-**Why it is hard.** The simplest model-independent baseline is a plain sample representation — which
-discards exactly the structure the programme wants to preserve.
+**Why it is hard.** Two easy answers exist and neither is acceptable: keep the original model (not
+independent), or fall back to plain samples (which discards exactly the structure the programme wants to
+preserve). The interesting middle is a standardised, reproducible component plus a structural layer that
+remains meaningful without it.
 
-**What would answer it.** A representation whose non-learned decode path still exposes structure, with a
-measured comparison against the sample baseline.
+**What would answer it.** A design in which an alternative conformant decoder — a different
+implementation, or a documented fallback path — preserves measurable structure, compared against a
+sample-only baseline.
 
 **Related.** H-03 · [Area notes](model-independence/README.md)
 
@@ -403,6 +471,36 @@ too loose to prevent divergence.
 compatibility), a registry policy, and evidence from a hostile-extension test.
 
 **Related.** H-07 · [Area notes](interoperability/README.md)
+
+### RQ-604
+
+**Question.** What must be true of a neural component for it to be a normative part of a format —
+specification, licensing, versioning, numerical determinism, conformance, substitution?
+
+**Why it is hard.** Each requirement is individually plausible and collectively expensive. Full numerical
+determinism across hardware is not generally achievable for floating-point inference; conformance must
+therefore be defined in terms of tolerances or reference outputs, and the choice of tolerance becomes part
+of the format's meaning.
+
+**What would answer it.** A requirements checklist derived from at least two independent reimplementations,
+with the failure modes recorded — and a demonstration that conformance can be tested without the original
+authors or their hardware.
+
+**Related.** H-09, H-06, RQ-601, RQ-602 · [Area notes](model-independence/README.md)
+
+### RQ-605
+
+**Question.** Can a representation expose enough structure for a consumer device to predict decode cost —
+time, memory, energy — before decoding?
+
+**Why it is hard.** Cost depends on the decoder as much as on the content, and decoders vary. A prediction
+that holds for one implementation may be wrong for another, which puts the requirement back on
+conformance.
+
+**What would answer it.** A declared cost model with measured accuracy across a device class and at least
+two independent decoders, and a demonstration that the prediction is cheap relative to decoding.
+
+**Related.** H-11, RQ-303 · [Area notes](model-independence/README.md)
 
 ---
 

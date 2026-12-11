@@ -8,14 +8,17 @@ abstract: >-
   RVR is an open research initiative investigating whether a single, AI-native
   representation of digital information can serve human comprehension and machine
   interpretation simultaneously, across modalities, without dependence on a
-  particular model, vendor, or hardware family. The repository contains founding
-  principles, research questions, hypotheses, and processes for proposals and
-  pre-registered experiments. It contains no specification and no implementation.
+  private, unavailable, or irreproducible component. The repository contains
+  founding principles, research questions, hypotheses, and processes for proposals
+  and registered experiments. It contains no specification and no implementation.
 type: software
 authors:
   - name: "BlackRiver AI Ltd"
-version: "0.0.1"
+version: "0.1.0"
 date-released: "2026-12-11"
+license: Apache-2.0
+repository-code: "https://github.com/BlackRiverAI/RVR"
+url: "https://github.com/BlackRiverAI/RVR"
 keywords:
   - representation
   - information theory

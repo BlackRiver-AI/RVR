@@ -1,8 +1,11 @@
-blank_issues_enabled: false
+blank_issues_enabled: true
 contact_links:
-  - name: Read the research questions first
-    url: https://github.com/BlackRiverAI/RVR/blob/main/research/QUESTIONS.md
-    about: Most ideas that feel new are already registered. Check before opening an issue.
+  - name: Join the research discussion
+    url: https://github.com/BlackRiverAI/RVR/discussions
+    about: Open-ended questions, competing approaches, and half-formed ideas belong here.
+  - name: Read the welcome note first
+    url: https://github.com/BlackRiverAI/RVR/blob/main/docs/welcome.md
+    about: Two minutes on what this project is, and three useful things you can do today.
   - name: Security policy
     url: https://github.com/BlackRiverAI/RVR/blob/main/SECURITY.md
     about: Do not report vulnerabilities in public issues.

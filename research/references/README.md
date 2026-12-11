@@ -66,6 +66,16 @@ whose existence is not in question, with details still to be confirmed.
 - AOMedia — *AV1 Bitstream and Decoding Process Specification*.
 - ISO/IEC 23008-12 — HEIF.
 
+### Standardised neural components
+
+- ISO/IEC 15938-17 — *Compression of neural networks for multimedia content description and analysis*
+  (MPEG NNR). Evidence that a neural artefact can be standardised and transmitted; it does not address
+  open-domain representation.
+- ONNX — an open specification for exchanging neural network models. Relevant to portability and
+  long-term access, not to representation design directly.
+
+*These are starting points for the question "what makes a neural component normative?", not answers.*
+
 ### Semantics and knowledge representation
 
 - Gruber, T. R. — *A Translation Approach to Portable Ontology Specifications* (1993).
