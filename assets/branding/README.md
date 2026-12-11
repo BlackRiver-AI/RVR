@@ -22,6 +22,7 @@ glow, no neural-network motif, and no imagery of brains, circuits, or robots.
 | [`rvr-mark.svg`](rvr-mark.svg) | Primary mark, black on light surfaces |
 | [`rvr-mark-inverse.svg`](rvr-mark-inverse.svg) | Primary mark, white on dark surfaces |
 | [`rvr-mark-tile.svg`](rvr-mark-tile.svg) | Square application for avatars and small formats |
+| [`rvr-avatar-512.png`](rvr-avatar-512.png) | 512 px raster for the GitHub organisation avatar |
 | [`rvr-lockup.svg`](rvr-lockup.svg) · [PNG](rvr-lockup.png) | Horizontal lockup on light surfaces |
 | [`rvr-lockup-inverse.svg`](rvr-lockup-inverse.svg) · [PNG](rvr-lockup-inverse.png) | Horizontal lockup on dark surfaces |
 | [`rvr-identity-sheet.png`](rvr-identity-sheet.png) | One-page identity overview (preview artefact) |
@@ -83,7 +84,8 @@ root:
 python3 scripts/make-identity-sheet.py   # rebuilds the one-page identity sheet
 ```
 
-Both scripts are deterministic and need no network access.
+Both scripts are deterministic and need no network access. The 512 px avatar is rendered from
+`rvr-mark-tile.svg` with the same HTML wrapper used by the script.
 
 ## What this identity is not
 
