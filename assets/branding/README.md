@@ -36,6 +36,7 @@ glow, no neural-network motif, and no imagery of brains, circuits, or robots.
 | [`rvr-lockup.svg`](rvr-lockup.svg) · [PNG](rvr-lockup.png) | Horizontal lockup on light surfaces |
 | [`rvr-lockup-inverse.svg`](rvr-lockup-inverse.svg) · [PNG](rvr-lockup-inverse.png) | Horizontal lockup on dark surfaces |
 | [`rvr-identity-sheet.png`](rvr-identity-sheet.png) | One-page identity overview (preview artefact) |
+| [`rvr-social-preview.svg`](rvr-social-preview.svg) · [PNG](rvr-social-preview.png) | 1280 × 640 social preview for GitHub and link cards |
 
 ## The banner
 
@@ -96,6 +97,9 @@ python3 scripts/make-identity-sheet.py   # rebuilds the one-page identity sheet
 
 Both scripts are deterministic and need no network access. The 512 px avatar is rendered from
 `rvr-mark-tile.svg` with the same HTML wrapper used by the script.
+
+The social preview is a 1280 × 640 rendering of `rvr-social-preview.svg` on pure black; it is uploaded
+manually in the repository settings, because GitHub exposes no API for the social preview image.
 
 ## What this identity is not
 
