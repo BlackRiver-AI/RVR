@@ -231,13 +231,13 @@ As of the founding research phase:
 
 | Element | State |
 |---|---|
-| Founding principles | Stated, subject to founder approval |
+| Founding principles | Stated; approved as the founding framework (2026-12-11) |
 | Research questions | 32 registered, none resolved |
 | Hypotheses | 11 registered, all untested |
 | Experiments | None run |
 | Proposals | None submitted |
 | Decisions | 4 recorded (process, scope, licensing proposal, governance simplification) |
-| Licensing | Three-license structure prepared, founder approval pending |
+| Licensing | Three-license structure approved by the founder (2026-12-11) |
 | Specification | Does not exist |
 | Implementations | None, by design |
 

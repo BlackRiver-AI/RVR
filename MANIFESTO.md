@@ -133,6 +133,9 @@ the most valuable asset we have.
 
 Use it well.
 
+RVR was founded on 11 December 2026 by **Romain Chanas** as a research initiative of BlackRiver AI Ltd —
+an institution built to hold the work, not to own the question.
+
 ---
 
 <p align="center"><sub><strong>BLACKRIVER RVR</strong> · The lingua franca of the AI era · One format. Every modality. Any intelligence.</sub></p>

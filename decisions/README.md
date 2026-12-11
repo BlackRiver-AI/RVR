@@ -35,6 +35,6 @@ Each record is `NNNN-short-slug.md` and contains:
 |---|---|---|---|
 | [0001](0001-epistemic-artifact-model.md) | Separate principles, questions, hypotheses, experiments, proposals, decisions, and specifications | proposed | 1 |
 | [0002](0002-no-specification-in-founding-phase.md) | No syntax, format, or codec during the founding research phase | accepted | 3 |
-| [0003](0003-three-license-structure.md) | Adopt a three-license structure | pending founder approval | 3 |
+| [0003](0003-three-license-structure.md) | Adopt a three-license structure | accepted (2026-12-11) | 3 |
 | [0004](0004-post-ai-research-stance.md) | Neural components are not excluded; independence means reproducibility | accepted | 3 |
 | [0005](0005-gate-claims-not-exploration.md) | Gate claims, not exploration | accepted | 2 |

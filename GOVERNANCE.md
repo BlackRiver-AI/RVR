@@ -3,10 +3,13 @@
 > **Status: interim.** This document describes how the repository is run today, while the research is
 > being framed. It is deliberately light. Rigour comes from the evidence standards, not from the
 > paperwork. Several questions remain reserved for the founder and are listed at the end.
+>
+> BlackRiver RVR was founded on **11 December 2026** by **Romain Chanas**, founder of BlackRiver AI and
+> creator of the RVR research initiative.
 
 ## 1. Stewardship
 
-RVR is an initiative of **BlackRiver AI Ltd**, founded and currently led by its founder. During the
+RVR is an initiative of **BlackRiver AI Ltd**, founded and currently led by **Romain Chanas**. During the
 founding research phase the repository operates under **founder stewardship**:
 
 - The founder holds final authority over naming, licensing, governance, and any commitment that would
@@ -90,7 +93,7 @@ These are open and must not be assumed settled by anything in this repository.
 
 | # | Question | Status |
 |---|---|---|
-| G-1 | Approve the three-license structure in [`LICENSING.md`](LICENSING.md) (Apache 2.0 / CC BY 4.0 / CC0 1.0) | **Prepared, approval pending** |
+| G-1 | Approve the three-license structure in [`LICENSING.md`](LICENSING.md) (Apache 2.0 / CC BY 4.0 / CC0 1.0) | **Approved 2026-12-11** |
 | G-2 | What governance model replaces founder stewardship, and when? | Unresolved |
 | G-3 | Which body, if any, should eventually hold stewardship? | Unresolved |
 | G-4 | What does "RVR" stand for, if anything? | Deliberately undefined |
@@ -99,8 +102,8 @@ These are open and must not be assumed settled by anything in this repository.
 | G-7 | Funding model, and the independence conditions attached to it | Unresolved |
 | G-8 | Policy on contributions from parties subject to export controls or sanctions | Unresolved |
 
-Until **G-1** is approved, the licensing position is a proposal, not a settled fact. Until **G-2** and
-**G-3** are resolved, the project cannot claim to be governed by anyone other than its founder.
+The licensing position is settled for the published repository. Until **G-2** and **G-3** are resolved,
+the project cannot claim to be governed by anyone other than its founder.
 
 ## 8. Continuity
 

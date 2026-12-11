@@ -14,6 +14,10 @@ abstract: >-
 type: software
 authors:
   - name: "BlackRiver AI Ltd"
+  - family-names: "Chanas"
+    given-names: "Romain"
+    affiliation: "BlackRiver AI"
+    role: "Founder and creator of the RVR research initiative"
 version: "0.1.0"
 date-released: "2026-12-11"
 license: Apache-2.0

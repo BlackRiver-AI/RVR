@@ -111,6 +111,9 @@ Eight intersecting areas. None is resolved; each may reshape the others.
 3. **Negative results are kept.** A hypothesis that fails is recorded with the evidence that refuted it.
 4. **Competing approaches are welcome.** No architecture has been chosen. Proposals that disagree with
    ours are the point, not a problem.
+5. **Provenance is disclosed.** The founding materials were prepared with substantial AI assistance under
+   the founder's direction and review. Contributions state the assistance they received, per
+   [`AGENTS.md`](AGENTS.md).
 
 ## Join
 
@@ -144,6 +147,8 @@ achievable, and publishes that. See [`ROADMAP.md`](ROADMAP.md).
 | Question, method, and registers | Comparative studies and first experiments | A candidate family, and only then a specification |
 
 ## Licensing and governance
+
+Approved by the founder on 11 December 2026.
 
 - **Documents and research:** CC BY 4.0.
 - **Software and reference implementations:** Apache License 2.0.
@@ -185,5 +190,6 @@ RVR/
 
 <p align="center">
 <sub><strong>BLACKRIVER RVR</strong> · The lingua franca of the AI era · One format. Every modality. Any intelligence.</sub><br>
-<sub><em>Neither humanity nor AI should own the future.</em></sub>
+<sub><em>Neither humanity nor AI should own the future.</em></sub><br><br>
+<sub>Founded by Romain Chanas · BlackRiver AI · 2026</sub>
 </p>

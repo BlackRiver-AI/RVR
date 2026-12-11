@@ -3,10 +3,21 @@
 RVR uses **three licenses**, each matched to the kind of material it governs. This document defines the
 scope of each, records the exact texts, and states what remains undecided.
 
-> **Status: prepared under founder direction; explicit founder approval is required before public
-> publication.** Licensing is a Class 3 decision ([`GOVERNANCE.md`](GOVERNANCE.md)). This structure was
-> proposed by the founder and is documented here in full so that the approval can be given against a
-> precise text rather than a description.
+> **Status: approved.** The structure below was approved by **Romain Chanas**, founder of BlackRiver AI
+> and creator of the RVR research initiative, on **11 December 2026**, for the public launch of the
+> repository. It is recorded as [ADR-0003](decisions/0003-three-license-structure.md). Licensing remains a
+> foundational decision ([`GOVERNANCE.md`](GOVERNANCE.md)), so any future change requires the same
+> authority.
+
+## Approval record
+
+| Field | Value |
+|---|---|
+| Approved by | Romain Chanas, founder of BlackRiver AI |
+| Date | 11 December 2026 |
+| Instrument | Apache License 2.0 (software); CC BY 4.0 (documentation); CC0 1.0 (designated test vectors); branding excluded |
+| Scope | The repository as published, and all material added under these terms thereafter |
+| Recorded in | [ADR-0003](decisions/0003-three-license-structure.md) |
 
 ---
 
@@ -86,6 +97,11 @@ everyone the same rights the project grants.
   to publish under these licenses, and asking for one would undermine the neutrality claim in
   [`GOVERNANCE.md`](GOVERNANCE.md).
 
+A DCO sign-off is an **attestation**, not a cryptographic signature. It records that the contributor has
+the right to submit the contribution; it does not verify their identity and does not produce GitHub's
+"Verified" badge. Commits show as unverified unless a signing key is configured, and the absence of that
+badge says nothing about the validity of the contribution.
+
 Prior to this licensing structure, the repository was published without a license. All material in the
 founding commit was authored for BlackRiver AI Ltd; the founder should confirm that this structure
 applies to it. No third-party contributions predate this document.
@@ -142,7 +158,7 @@ only — no copied text — and is deliberately unverified pending bibliographic
 
 | Item | Status | Why it is not decided here |
 |---|---|---|
-| Founder approval of this structure | **Pending** | Publication is blocked until given. |
+| Founder approval of this structure | **Approved 2026-12-11** | See the approval record above. |
 | Trademark registration and naming policy | **Open** (G-5) | Requires a filing decision and budget. |
 | Patent policy for future contributions and for the standard | **Open** (G-6) | Apache 2.0 grants patents for code; a specification-wide commitment is a separate instrument. |
 | License of a future *formal specification* | **Open** | Intent: royalty-free implementation, permissive text, explicit patent position. The instrument is chosen at review point D, with the governance body, not now. |

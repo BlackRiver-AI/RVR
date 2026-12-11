@@ -91,9 +91,8 @@ Yes, with attribution, under the license that governs each kind of material: CC 
 research, Apache 2.0 for software, CC0 1.0 for test vectors explicitly designated as such, and no license
 for the branding. The scope and the exact texts are in [`LICENSING.md`](../LICENSING.md).
 
-One caveat: the licensing structure is prepared but **not yet approved by the founder**, and publication
-will not proceed until it is. If you are planning to build on the material at scale, check the status
-there first.
+The structure was approved by the founder on 11 December 2026, and the approval record is in the same
+document.
 
 ### How can I contribute if there is nothing to build?
 

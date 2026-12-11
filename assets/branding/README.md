@@ -88,6 +88,6 @@ Both scripts are deterministic and need no network access.
 ## What this identity is not
 
 It is not a logo system for a product, and it does not include a typeface licence, a colour space
-specification, or a trademark registration. Those are part of the unresolved governance and legal work
-described in [`../../GOVERNANCE.md`](../../GOVERNANCE.md) and
-[`../../LICENSING.md`](../../LICENSING.md).
+specification, or a trademark registration. The identity is excluded from the repository's open licenses:
+see [`../../LICENSING.md`](../../LICENSING.md#5-branding-and-trademark), and the outstanding trademark
+question in [`../../GOVERNANCE.md`](../../GOVERNANCE.md#7-unresolved--reserved-for-the-founder).

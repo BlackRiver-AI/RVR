@@ -1,6 +1,6 @@
 # ADR-0001 — Separate the epistemic layers of the repository
 
-- **Status:** proposed (pending founder approval)
+- **Status:** accepted (founder review, 11 December 2026)
 - **Date:** 2026-12-11
 - **Decision class:** 1 — reversible process decision
 - **Supersedes:** —
@@ -52,6 +52,11 @@ The taxonomy is modelled on conventions common in standards development and in e
 practice; see [`../docs/epistemic-model.md`](../docs/epistemic-model.md) for the full description. Its
 value is not theoretical but operational: whether it actually prevents overstatement will be observable
 in the repository's history.
+
+## Approval
+
+Reviewed and approved by **Romain Chanas**, founder of BlackRiver AI and creator of the RVR research
+initiative, on **11 December 2026**, with the research framework as a whole.
 
 ## Reversibility
 

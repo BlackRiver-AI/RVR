@@ -1,6 +1,6 @@
 # ADR-0003 — Adopt a three-license structure
 
-- **Status:** proposed — awaiting explicit founder approval before public publication
+- **Status:** accepted — approved by the founder on 11 December 2026
 - **Date:** 2026-12-11
 - **Decision class:** 3 (foundational)
 - **Supersedes:** the previous unlicensed state documented in the founding commit
@@ -40,6 +40,11 @@ be shared freely. The neutrality claim becomes legally credible rather than rhet
 be maintained as directories are added. Future specification licensing remains a separate decision.
 
 **Impossible.** A contributor cannot be required to assign copyright, which was never intended anyway.
+
+## Approval
+
+Approved by **Romain Chanas**, founder of BlackRiver AI and creator of the RVR research initiative, on
+**11 December 2026**, for the public launch of the repository.
 
 ## Evidence
 
