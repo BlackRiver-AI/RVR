@@ -24,6 +24,13 @@ Two commitments run through every area:
    and which worsened. The twelve objectives are defined in
    [`../RESEARCH.md#4-the-objective-vector`](../RESEARCH.md#4-the-objective-vector).
 
+## Exploratory foundations
+
+[`foundations/`](foundations/README.md) is not a ninth area. It holds speculative material that sits
+*upstream* of the registers: questions not yet precise enough to answer, framings that may be wrong, and a
+provenance record of the discussions that produced them. Nothing there is a finding, a registered
+hypothesis, or a decision — and surviving discussion does not make it one.
+
 ## Registers
 
 - [`QUESTIONS.md`](QUESTIONS.md) — all research questions, numbered by area.
