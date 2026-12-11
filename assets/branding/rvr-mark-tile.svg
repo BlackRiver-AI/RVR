@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="RVR mark tile">
+  <title>RVR — mark tile</title>
+  <desc>Square application of the RVR convergence mark, for organization avatars and small-format use.</desc>
+  <rect width="256" height="256" rx="56" fill="#0A0A0A"/>
+  <g fill="none" stroke="#FAFAFA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 66 C100 66 126 128 188 128"/>
+    <path d="M44 128 L188 128"/>
+    <path d="M44 190 C100 190 126 128 188 128"/>
+    <path d="M188 128 L212 128"/>
+  </g>
+</svg>

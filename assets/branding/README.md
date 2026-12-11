@@ -1,0 +1,93 @@
+# Visual Identity
+
+A preliminary, monochrome identity for an international research initiative. It is deliberately
+restrained: the subject is a research question, not a product launch.
+
+**Status:** preliminary. The identity is subject to founder approval and should be treated as a working
+proposal, not a locked brand system.
+
+## The mark
+
+Three streams converge into a single continuous line. The reading is intentional and double:
+
+- **Structurally** — many modalities, one representation. The convergence is not a container: the lines
+  become one line.
+- **Historically** — a river delta. BlackRiver.
+
+The mark is monoline, geometrically constructed, and prints at one colour. It contains no gradient, no
+glow, no neural-network motif, and no imagery of brains, circuits, or robots.
+
+| File | Use |
+|---|---|
+| [`rvr-mark.svg`](rvr-mark.svg) | Primary mark, black on light surfaces |
+| [`rvr-mark-inverse.svg`](rvr-mark-inverse.svg) | Primary mark, white on dark surfaces |
+| [`rvr-mark-tile.svg`](rvr-mark-tile.svg) | Square application for avatars and small formats |
+| [`rvr-lockup.svg`](rvr-lockup.svg) · [PNG](rvr-lockup.png) | Horizontal lockup on light surfaces |
+| [`rvr-lockup-inverse.svg`](rvr-lockup-inverse.svg) · [PNG](rvr-lockup-inverse.png) | Horizontal lockup on dark surfaces |
+| [`rvr-identity-sheet.png`](rvr-identity-sheet.png) | One-page identity overview (preview artefact) |
+
+## The banner
+
+| File | Use |
+|---|---|
+| [`rvr-banner-dark.svg`](rvr-banner-dark.svg) · [PNG](rvr-banner-dark.png) | Dark surfaces, default repository banner |
+| [`rvr-banner-light.svg`](rvr-banner-light.svg) · [PNG](rvr-banner-light.png) | Light surfaces, print, documentation |
+
+The README serves the appropriate banner using a `prefers-color-scheme` switch, so the identity remains
+legible in both GitHub themes.
+
+## Colour
+
+The palette is monochrome by design. A single ink and a single ground, with two neutral greys for
+hierarchy; the identity carries no accent colour, because an accent would date the material and compete
+with the content.
+
+| Token | Dark | Light | Use |
+|---|---|---|---|
+| Ink | `#FAFAFA` | `#0A0A0A` | Wordmark, mark, primary text |
+| Ground | `#0A0A0A` | `#F7F7F5` | Banner background |
+| Muted | `#9E9E9E` | `#5E5E5A` | Secondary text, descriptors |
+| Faint | `#6E6E6E` | `#8A8A85` | Tertiary text, metadata |
+| Rule | `#2E2E2E` | `#D6D6D2` | Hairlines and separators |
+
+Reproduction in true black and white is intended, not tolerated.
+
+## Typography
+
+- **Primary:** Inter (or Inter Display), used in Light for headlines, Regular for body, and Bold for the
+  RVR wordmark.
+- **Tracking:** wide tracking on the wordmark and on descriptors (0.2–0.45 em) to give the lockup a
+  documentary rather than promotional register.
+- **Fallback:** any neutral grotesque with a similar x-height; the identity must survive font
+  substitution.
+
+No serif display faces, no all-caps headlines longer than one line, no decorative ligatures.
+
+## Usage
+
+- Clear space around the mark: at least the height of one stream stroke on all sides.
+- Minimum sizes: mark 16 px for the tile, 24 px for the line mark; lockup 160 px wide.
+- Do not recolour, outline, rotate, add shadows, or place the mark on a photographic background.
+- Do not use the mark as a bullet, a spinner, or a decorative divider.
+- The descriptor "The lingua franca of the AI era" is part of the identity and is set in sentence case.
+  "One format. Every modality. Any intelligence." is a secondary phrase and is set in small caps or
+  wide-tracked uppercase.
+
+## Regenerating the raster assets
+
+The SVGs are the source of truth; the PNGs are renders at their intrinsic size. From the repository
+root:
+
+```sh
+./scripts/render-branding.sh     # renders every SVG to PNG (needs Chromium)
+python3 scripts/make-identity-sheet.py   # rebuilds the one-page identity sheet
+```
+
+Both scripts are deterministic and need no network access.
+
+## What this identity is not
+
+It is not a logo system for a product, and it does not include a typeface licence, a colour space
+specification, or a trademark registration. Those are part of the unresolved governance and legal work
+described in [`../../GOVERNANCE.md`](../../GOVERNANCE.md) and
+[`../../LICENSE-STATUS.md`](../../LICENSE-STATUS.md).

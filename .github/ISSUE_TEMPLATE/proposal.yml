@@ -1,0 +1,92 @@
+name: Proposal
+description: Propose a design approach, challenge a principle, or compare competing ideas — at the level of structure.
+title: "proposal: "
+labels: ["proposal", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form opens a **proposal discussion**. The full proposal is written with
+        [`proposals/TEMPLATE.md`](https://github.com/BlackRiverAI/RVR/blob/main/proposals/TEMPLATE.md)
+        and submitted as a pull request.
+
+        Proposals describe **structure**, not syntax. A proposal containing a file example, grammar, or
+        byte layout will be returned with a request to describe what the example expresses instead.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What fails today? State it in terms of information lost, work duplicated, or capability unavailable — not in terms of novelty.
+    validations:
+      required: true
+
+  - type: textarea
+    id: claim
+    attributes:
+      label: Central claim
+      description: The assertion the proposal makes, in falsifiable terms.
+    validations:
+      required: true
+
+  - type: textarea
+    id: approach
+    attributes:
+      label: Approach, at the level of structure
+      description: What is represented, what relations exist, what the decoder is expected to do, and what is deliberately left unspecified. No syntax.
+    validations:
+      required: true
+
+  - type: textarea
+    id: disconfirm
+    attributes:
+      label: What would show this is wrong
+      description: Be specific. Proposals that cannot fail will be rejected.
+    validations:
+      required: true
+
+  - type: textarea
+    id: prior
+    attributes:
+      label: Prior art
+      description: What already exists, with verified references, and what is genuinely different.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of proposal
+      options:
+        - New design approach
+        - Challenge to a founding principle
+        - Comparison of existing approaches
+        - Missed design constraint
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: assistance
+    attributes:
+      label: AI assistance
+      options:
+        - None
+        - Assisted (drafting, editing, search)
+        - Substantial (analysis or text largely generated, then reviewed)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This proposal contains no syntax, grammar, byte layout, or file format.
+          required: true
+        - label: Every claim is labelled by epistemic status (established / hypothesised / assumed / speculative).
+          required: true
+        - label: Any references are real and checked against primary sources.
+          required: true
+        - label: I accept that AI assistance must be disclosed and that a human is accountable for this contribution.
+          required: true

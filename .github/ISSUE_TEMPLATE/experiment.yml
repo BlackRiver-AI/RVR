@@ -1,0 +1,76 @@
+name: Experiment
+description: Pre-register an experiment, or report an anomaly in an existing record.
+title: "experiment: "
+labels: ["experiment", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Experiments are **pre-registered**: the procedure, baselines, metrics, and decision rule are
+        published before results exist. Use
+        [`experiments/TEMPLATE.md`](https://github.com/BlackRiverAI/RVR/blob/main/experiments/TEMPLATE.md)
+        and open a pull request.
+
+        This issue is for discussion before registration. Results posted in an issue are not a finding.
+
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis under test
+      description: Quote the hypothesis ID and state the specific prediction this experiment tests.
+    validations:
+      required: true
+
+  - type: textarea
+    id: procedure
+    attributes:
+      label: Procedure
+      description: Precise enough that a competent third party could reproduce it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: baselines
+    attributes:
+      label: Baselines
+      description: Name each baseline and explain why it is strong. Weak baselines are the most common defect here.
+    validations:
+      required: true
+
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics and decision rule
+      description: Define each metric, name the tokenizer if tokens are counted, and state what outcome would support, refute, or leave the hypothesis inconclusive.
+    validations:
+      required: true
+
+  - type: textarea
+    id: artefacts
+    attributes:
+      label: Artefacts
+      description: Where code, data, and raw results will be published, and how a third party can obtain them.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Does the experiment involve human participants?
+      options:
+        - "No"
+        - "Yes — ethics and data handling described in the record"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: The procedure will not change after registration without a recorded amendment.
+          required: true
+        - label: The results will be published whether or not they support the hypothesis.
+          required: true
+        - label: No results or performance figures are included in this issue.
+          required: true

@@ -1,0 +1,20 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (experiment tooling, if any)
+node_modules/
+
+# Local artefacts
+*.log
+tmp/
+.cache/
+_scratch/

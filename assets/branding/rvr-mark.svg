@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="RVR mark">
+  <title>RVR — convergence mark</title>
+  <desc>Three streams that converge into a single continuous line. Many modalities, one representation.</desc>
+  <g fill="none" stroke="#0A0A0A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 64 C96 64 124 128 198 128"/>
+    <path d="M30 128 L198 128"/>
+    <path d="M30 192 C96 192 124 128 198 128"/>
+    <path d="M198 128 L238 128"/>
+  </g>
+</svg>

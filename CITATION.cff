@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  RVR is a research programme in its founding phase. There is no specification,
+  format, or implementation. Please cite it as a research initiative rather than
+  as a published standard or a software product.
+title: "BlackRiver RVR — Research Programme"
+abstract: >-
+  RVR is an open research initiative investigating whether a single, AI-native
+  representation of digital information can serve human comprehension and machine
+  interpretation simultaneously, across modalities, without dependence on a
+  particular model, vendor, or hardware family. The repository contains founding
+  principles, research questions, hypotheses, and processes for proposals and
+  pre-registered experiments. It contains no specification and no implementation.
+type: software
+authors:
+  - name: "BlackRiver AI Ltd"
+version: "0.0.1"
+date-released: "2026-12-11"
+keywords:
+  - representation
+  - information theory
+  - neural compression
+  - multimodal
+  - interoperability
+  - digital preservation
+  - open standard
+  - research programme

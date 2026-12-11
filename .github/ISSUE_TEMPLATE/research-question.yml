@@ -1,0 +1,86 @@
+name: Research question
+description: Propose a new question for the register, or sharpen an existing one.
+title: "question: "
+labels: ["research-question", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to propose a question the programme should be asking, or to sharpen one it
+        already asks. Read [`research/QUESTIONS.md`](https://github.com/BlackRiverAI/RVR/blob/main/research/QUESTIONS.md)
+        first — duplicates will be closed with a link.
+
+        A question must be **answerable in principle**. If it cannot be answered by any means,
+        that is itself worth stating, but it must be labelled as such.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: One or two sentences, phrased so that an answer could be recognised.
+      placeholder: "Does explicit cross-modal structure cost less than sidecar metadata at matched integrity, and if so, over what range?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Research area
+      options:
+        - Information theory
+        - Semantic representation
+        - Neural compression
+        - Multimodal unification
+        - Human readability
+        - Model independence
+        - Fidelity and reconstruction
+        - Interoperability
+        - Cross-cutting (token efficiency, accessibility, privacy, preservation, etc.)
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: What decision or hypothesis would change if this were answered?
+    validations:
+      required: true
+
+  - type: textarea
+    id: existing
+    attributes:
+      label: Existing questions and prior art
+      description: Which registered question is closest, and why is it not the same? Cite verified sources if relevant.
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What would answer it
+      description: What kind of evidence, formal result, or experiment would settle it?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: assistance
+    attributes:
+      label: AI assistance
+      description: Disclose the extent of AI assistance, as required by CONTRIBUTING.md.
+      options:
+        - None
+        - Assisted (drafting, editing, search)
+        - Substantial (analysis or text largely generated, then reviewed)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have read CONTRIBUTING.md and this is not a request for a syntax, format, or implementation.
+          required: true
+        - label: Any references I have cited are real, and I have checked them against the primary source.
+          required: true
