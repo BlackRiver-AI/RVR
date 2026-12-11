@@ -3,10 +3,20 @@
 A preliminary, monochrome identity for an international research initiative. It is deliberately
 restrained: the subject is a research question, not a product launch.
 
-**Status:** preliminary. The identity is subject to founder approval and should be treated as a working
-proposal, not a locked brand system.
+**Status:** preliminary for the RVR initiative; the BlackRiver AI mark is the existing company mark and is
+reproduced here unchanged.
 
-## The mark
+## Two marks, two scopes
+
+| Mark | Scope | Files |
+|---|---|---|
+| **BlackRiver AI** — two waves, white and river blue, on a dark tile | The institution. Used for the GitHub organisation, and for any BlackRiver AI project that is not RVR. | [`blackriver-mark.svg`](blackriver-mark.svg) · [`blackriver-avatar-512.png`](blackriver-avatar-512.png) |
+| **RVR** — three streams converging into one line | The research initiative. Used for the repository, documents, announcements, and any future specification. | [`rvr-mark.svg`](rvr-mark.svg) and the banner, lockup and tile files below |
+
+The organisation avatar uses the **BlackRiver AI** mark, because the organisation hosts work beyond RVR.
+The RVR mark identifies the initiative and should not be used as the institution's face.
+
+## The RVR mark
 
 Three streams converge into a single continuous line. The reading is intentional and double:
 
