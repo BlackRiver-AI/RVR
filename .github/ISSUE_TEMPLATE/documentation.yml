@@ -11,7 +11,7 @@ body:
         the programme has established.
 
         Do **not** use this form for security reports — see
-        [`SECURITY.md`](https://github.com/BlackRiverAI/RVR/blob/main/SECURITY.md).
+        [`SECURITY.md`](https://github.com/BlackRiver-AI/RVR/blob/main/SECURITY.md).
 
   - type: input
     id: where

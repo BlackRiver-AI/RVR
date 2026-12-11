@@ -21,8 +21,8 @@ authors:
 version: "0.1.0"
 date-released: "2026-12-11"
 license: Apache-2.0
-repository-code: "https://github.com/BlackRiverAI/RVR"
-url: "https://github.com/BlackRiverAI/RVR"
+repository-code: "https://github.com/BlackRiver-AI/RVR"
+url: "https://github.com/BlackRiver-AI/RVR"
 keywords:
   - representation
   - information theory

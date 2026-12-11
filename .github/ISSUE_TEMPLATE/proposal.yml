@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         This form opens a **proposal discussion**. The full proposal is written with
-        [`proposals/TEMPLATE.md`](https://github.com/BlackRiverAI/RVR/blob/main/proposals/TEMPLATE.md)
+        [`proposals/TEMPLATE.md`](https://github.com/BlackRiver-AI/RVR/blob/main/proposals/TEMPLATE.md)
         and submitted as a pull request.
 
         Proposals describe **structure**, not syntax. A proposal containing a file example, grammar, or

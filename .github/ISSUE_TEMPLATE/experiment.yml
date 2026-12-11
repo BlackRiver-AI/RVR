@@ -8,7 +8,7 @@ body:
       value: |
         Experiments are **pre-registered**: the procedure, baselines, metrics, and decision rule are
         published before results exist. Use
-        [`experiments/TEMPLATE.md`](https://github.com/BlackRiverAI/RVR/blob/main/experiments/TEMPLATE.md)
+        [`experiments/TEMPLATE.md`](https://github.com/BlackRiver-AI/RVR/blob/main/experiments/TEMPLATE.md)
         and open a pull request.
 
         This issue is for discussion before registration. Results posted in an issue are not a finding.

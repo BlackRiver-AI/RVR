@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Use this form to propose a question the programme should be asking, or to sharpen one it
-        already asks. Read [`research/QUESTIONS.md`](https://github.com/BlackRiverAI/RVR/blob/main/research/QUESTIONS.md)
+        already asks. Read [`research/QUESTIONS.md`](https://github.com/BlackRiver-AI/RVR/blob/main/research/QUESTIONS.md)
         first — duplicates will be closed with a link.
 
         A question must be **answerable in principle**. If it cannot be answered by any means,

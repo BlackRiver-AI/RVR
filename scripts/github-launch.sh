@@ -11,11 +11,11 @@
 #   ./scripts/github-launch.sh --check     # read-only: report what is missing
 #   ./scripts/github-launch.sh --publish   # create the public repository (confirmation required)
 #
-# Requires: git, gh (authenticated), and admin rights on the BlackRiverAI organisation.
+# Requires: git, gh (authenticated), and admin rights on the BlackRiver-AI organisation.
 
 set -euo pipefail
 
-ORG="BlackRiverAI"
+ORG="BlackRiver-AI"
 REPO="RVR"
 SLUG="$ORG/$REPO"
 DESCRIPTION="RVR — The lingua franca of the AI era. Open research into a universal, AI-native representation of digital information."

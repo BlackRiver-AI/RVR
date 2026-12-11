@@ -131,8 +131,8 @@ RVR is designed for **human–AI collaboration**. We invite:
 Contributions are judged on technical merit, reproducibility, and evidence — not on who or what produced
 them. Human and AI contributions are held to the same standard, and AI assistance is disclosed.
 
-Start with a [discussion](https://github.com/BlackRiverAI/RVR/discussions), an
-[issue](https://github.com/BlackRiverAI/RVR/issues), or a pull request. You do not need approval to think
+Start with a [discussion](https://github.com/BlackRiver-AI/RVR/discussions), an
+[issue](https://github.com/BlackRiver-AI/RVR/issues), or a pull request. You do not need approval to think
 out loud.
 
 ## Where this is going
